@@ -1,0 +1,31 @@
+product_id,product_code,product_name,category,subcategory,brand,type,size,watt,color,warranty_years,regular_price,cost_price,active_status
+1,TV-SAM-32-LED,"Samsung 32"" LED TV",Home Electronics,Television,Samsung,LED,32 Inch,60,Black,2,3299000,2200000,1
+2,TV-SAM-43-QLED,"Samsung 43"" QLED Smart TV",Home Electronics,Television,Samsung,QLED,43 Inch,80,Black,3,7499000,5000000,1
+3,TV-LG-55-OLED,"LG 55"" OLED 4K TV",Home Electronics,Television,LG,OLED,55 Inch,100,Black,3,15999000,11000000,1
+4,TV-SHA-24-LED,"Sharp 24"" LED TV",Home Electronics,Television,Sharp,LED,24 Inch,40,Black,2,2199000,1400000,1
+5,TV-TCL-50-4K,"TCL 50"" 4K Android TV",Home Electronics,Television,TCL,4K Android,50 Inch,90,Black,2,4999000,3300000,1
+6,TV-PHI-65-4K,"Philips 65"" 4K Ambilight TV",Home Electronics,Television,Philips,4K Ambilight,65 Inch,130,Black,3,11499000,7800000,1
+7,AC-SAM-1PK-STD,Samsung AC Split 1 PK Standard,Home Electronics,AC,Samsung,Split Std,1 PK,840,White,2,3799000,2500000,1
+8,AC-LG-1.5PK-INV,LG AC Split 1.5 PK Inverter,Home Electronics,AC,LG,Split Inv,1.5 PK,1200,White,3,6499000,4300000,1
+9,AC-DKN-2PK-INV,Daikin AC Split 2 PK Inverter,Home Electronics,AC,Daikin,Split Inv,2 PK,1600,White,5,9299000,6200000,1
+10,AC-PAN-1PK-STD,Panasonic AC Split 1 PK Std,Home Electronics,AC,Panasonic,Split Std,1 PK,780,White,2,3599000,2400000,1
+11,AC-SHA-1.5PK-STD,Sharp AC Split 1.5 PK Standard,Home Electronics,AC,Sharp,Split Std,1.5 PK,1100,White,2,4799000,3100000,1
+12,AC-MTS-1PK-INV,Mitsubishi AC 1 PK Inverter,Home Electronics,AC,Mitsubishi,Split Inv,1 PK,750,White,5,5699000,3800000,1
+13,KLK-SAM-2P-200L,Samsung 2-Door Refrigerator 200L,Home Electronics,Refrigerator,Samsung,2-Door,200 L,120,Silver,2,3299000,2200000,1
+14,KLK-LG-2P-300L,LG 2-Door Refrigerator 300L,Home Electronics,Refrigerator,LG,2-Door,300 L,150,Silver,3,4999000,3300000,1
+15,KLK-SHA-1P-120L,Sharp 1-Door Refrigerator 120L,Home Electronics,Refrigerator,Sharp,1-Door,120 L,80,White,2,1899000,1200000,1
+16,KLK-PAN-SBS-500L,Panasonic Side by Side 500L,Home Electronics,Refrigerator,Panasonic,Side by Side,500 L,200,Black,3,12499000,8500000,1
+17,KLK-AQA-2P-230L,Aqua 2-Door Refrigerator 230L,Home Electronics,Refrigerator,Aqua,2-Door,230 L,130,White,2,3099000,2000000,1
+18,MWV-SAM-23L,Samsung Microwave 23L Solo,Home Electronics,Microwave,Samsung,Solo,23 L,800,Black,1,899000,580000,1
+19,MWV-SHA-30L-GRL,Sharp Microwave Grill 30L,Home Electronics,Microwave,Sharp,Grill,30 L,1000,Silver,1,1299000,850000,1
+20,MWV-PAN-25L-GRL,Panasonic Microwave Grill 25L,Home Electronics,Microwave,Panasonic,Grill,25 L,950,Black,1,1199000,780000,1
+21,MWV-EMG-30L-CONV,Electrolux Convection Microwave,Home Electronics,Microwave,Electrolux,Convection,30 L,1100,Silver,2,2299000,1500000,1
+22,MES-LG-FL-9KG,LG Front Load Washing Machine 9kg,Home Electronics,Washing Machine,LG,Front Load,9 Kg,500,White,3,6299000,4200000,1
+23,MES-SAM-FL-10KG,Samsung Front Load Washing Machine 10kg,Home Electronics,Washing Machine,Samsung,Front Load,10 Kg,550,Silver,3,7499000,5000000,1
+24,MES-PHI-TL-7KG,Philips Top Load Washing Machine 7kg,Home Electronics,Washing Machine,Philips,Top Load,7 Kg,450,White,2,2499000,1600000,1
+25,MES-PAN-TL-8KG,Panasonic Top Load Washing Machine 8kg,Home Electronics,Washing Machine,Panasonic,Top Load,8 Kg,480,White,2,3199000,2100000,1
+26,WTR-ARN-30L-STG,Ariston Water Heater Storage 30L,Home Electronics,Water Heater,Ariston,Storage,30 L,1500,White,2,1799000,1150000,1
+27,WTR-PHI-INSTANT,Philips Water Heater Instant,Home Electronics,Water Heater,Philips,Instant,N/A,3500,White,1,699000,440000,1
+28,WTR-RIN-30L-STG,Rinnai Water Heater Storage 30L,Home Electronics,Water Heater,Rinnai,Storage,30 L,1600,White,2,1899000,1200000,1
+29,VAC-DYS-V11,Dyson Cordless Vacuum V11,Home Electronics,Vacuum Cleaner,Dyson,Cordless,N/A,185,Yellow,2,8999000,6000000,1
+30,SDA-PHI-AIR-FRY,Philips Air Fryer HD9252,Home Electronics,Small Appliance,Philips,Air Fryer,N/A,1400,Black,1,1499000,950000,1

@@ -1,0 +1,31 @@
+employee_id,employee_code,employee_name,position,department,store_id,hire_date,employment_status
+1,EMP-001,Budi Santoso,Cashier,Operations,1,2020-02-19,Active
+2,EMP-002,Siti Rahayu,Sales Associate,Sales,1,2021-05-12,Active
+3,EMP-003,Ahmad Fauzi,Sales Associate,Sales,1,2019-04-17,Active
+4,EMP-004,Dewi Lestari,Sales Associate,Sales,2,2018-09-30,Active
+5,EMP-005,Reza Pratama,Sales Associate,Sales,2,2019-05-30,Active
+6,EMP-006,Nurul Hidayah,Sales Supervisor,Sales,3,2020-02-24,Active
+7,EMP-007,Hendra Gunawan,Senior Sales,Sales,3,2021-11-02,Active
+8,EMP-008,Maya Sari,Sales Supervisor,Sales,4,2021-01-08,Active
+9,EMP-009,Faisal Rahman,Sales Associate,Sales,4,2021-07-01,Active
+10,EMP-010,Rina Wulandari,Cashier,Operations,5,2019-02-13,Active
+11,EMP-011,Agus Setiawan,Cashier,Operations,5,2021-06-09,Active
+12,EMP-012,Lina Permata,Senior Sales,Sales,5,2019-03-20,Active
+13,EMP-013,Doni Kurniawan,Sales Associate,Sales,6,2020-03-05,Active
+14,EMP-014,Sri Wahyuni,Sales Supervisor,Sales,6,2019-03-12,Active
+15,EMP-015,Bambang Heryanto,Sales Associate,Sales,7,2020-08-03,Active
+16,EMP-016,Fitri Handayani,Sales Supervisor,Sales,7,2019-01-02,Active
+17,EMP-017,Rizky Aditya,Senior Sales,Sales,8,2019-11-25,Active
+18,EMP-018,Yuni Astuti,Sales Associate,Sales,8,2020-12-18,Active
+19,EMP-019,Galih Prasetyo,Sales Supervisor,Sales,9,2018-06-29,Active
+20,EMP-020,Mira Susanti,Cashier,Operations,9,2019-10-10,Active
+21,EMP-021,Eko Purnomo,Cashier,Operations,10,2018-03-29,Active
+22,EMP-022,Taufik Hidayat,Sales Associate,Sales,1,2021-02-16,Active
+23,EMP-023,Neni Rahmawati,Sales Associate,Sales,2,2020-05-20,Active
+24,EMP-024,Dimas Pratama,Sales Associate,Sales,3,2020-01-13,Active
+25,EMP-025,Sari Dewi,Senior Sales,Sales,4,2018-06-15,Active
+26,EMP-026,Wahyu Andrianto,Cashier,Operations,5,2020-11-28,Active
+27,EMP-027,Larasati Putri,Sales Associate,Sales,6,2021-05-25,Active
+28,EMP-028,Joko Widodo Jr,Cashier,Operations,7,2018-04-16,Active
+29,EMP-029,Esti Nurjanah,Sales Associate,Sales,8,2018-09-22,Active
+30,EMP-030,Farhan Maulana,Sales Associate,Sales,9,2018-11-26,Active

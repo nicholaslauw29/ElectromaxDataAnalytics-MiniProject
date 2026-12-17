@@ -1,0 +1,11 @@
+store_id,store_code,store_name,store_type,format,city,province,area,region,area_sqm,opening_date,store_status,monthly_target
+1,TK-JKT-01,ElektroMax Grand Indonesia,Flagship,Mall,Central Jakarta,Jakarta,Java,Region 1,1400,2018-03-01,Active,600000000
+2,TK-JKT-02,ElektroMax Pondok Indah Mall,Regular,Mall,South Jakarta,Jakarta,Java,Region 1,900,2019-06-15,Active,400000000
+3,TK-JKT-03,ElektroMax Mall of Indonesia,Regular,Mall,North Jakarta,Jakarta,Java,Region 1,850,2020-04-01,Active,350000000
+4,TK-BDG-01,ElektroMax Paris Van Java,Regular,Mall,Bandung,West Java,Java,Region 2,800,2019-09-01,Active,320000000
+5,TK-SBY-01,ElektroMax Tunjungan Plaza,Flagship,Mall,Surabaya,East Java,Java,Region 2,1200,2018-11-01,Active,500000000
+6,TK-YGY-01,ElektroMax Malioboro Mall,Regular,Mall,Yogyakarta,Yogyakarta,Java,Region 2,600,2020-08-01,Active,200000000
+7,TK-SMG-01,ElektroMax Paragon Mall,Regular,Mall,Semarang,Central Java,Java,Region 2,750,2019-04-01,Active,280000000
+8,TK-MDN-01,ElektroMax Sun Plaza,Regular,Mall,Medan,North Sumatra,Sumatra,Region 3,700,2020-02-01,Active,260000000
+9,TK-MKS-01,ElektroMax Trans Studio,Regular,Mall,Makassar,South Sulawesi,Sulawesi,Region 4,550,2021-07-01,Active,210000000
+10,TK-PLG-01,ElektroMax Palembang Indah,Outlet,Stand-alone,Palembang,South Sumatra,Sumatra,Region 3,480,2022-01-01,Active,180000000

@@ -1,0 +1,522 @@
+customer_id,customer_code,customer_name,gender,birth_date,age_group,city,province,segment,registration_date,email,phone_number,is_member
+1,WLK-0000,Walk-in Customer,,,,,,Regular,,,,0
+2,MBR-0002,Wawan Nugroho,Male,2002-11-06,< 25,South Jakarta,Jakarta,Regular,2022-02-17,wawan2@email.com,0831-8761-7865,1
+3,MBR-0003,Fitri Wijaya,Male,1979-05-20,36-45,Central Jakarta,Jakarta,Silver,2023-11-07,fitri3@email.com,0827-9575-7640,1
+4,MBR-0004,Mira Lestari,Male,1998-05-18,25-35,Medan,North Sumatra,Regular,2023-12-26,mira4@email.com,0898-8801-1914,1
+5,MBR-0005,Ivan Wulandari,Female,1977-02-04,> 45,Bekasi,West Java,Regular,2022-12-23,ivan5@email.com,0832-7715-3384,1
+6,MBR-0006,Nani Hidayat,Female,1984-05-04,36-45,Solo,Central Java,Regular,2022-05-29,nani6@email.com,0874-5713-1182,1
+7,MBR-0007,Laras Lestari,Female,1983-07-13,36-45,Semarang,Central Java,Silver,2024-03-01,,0863-7078-9755,1
+8,MBR-0008,Fitri Permata,Male,1993-12-28,25-35,Medan,North Sumatra,Silver,2023-04-17,fitri8@email.com,0849-4703-6089,1
+9,MBR-0009,Galih Hidayat,Male,1985-07-10,36-45,Makassar,South Sulawesi,Regular,2024-06-15,galih9@email.com,0863-5197-2141,1
+10,MBR-0010,Gilang Prasetyo,Female,2000-09-05,< 25,Sidoarjo,East Java,Silver,2023-08-19,gilang10@email.com,0862-3611-5625,1
+11,MBR-0011,Yudi Nugroho,Male,1994-06-07,25-35,Solo,Central Java,Regular,2023-12-29,yudi11@email.com,0898-5839-4166,1
+12,MBR-0012,Reza Setiawan,Female,1996-12-25,25-35,Malang,East Java,Silver,2023-12-09,reza12@email.com,0894-7551-1059,1
+13,MBR-0013,Hani Iskandar,Male,1970-09-10,> 45,Depok,West Java,Gold,2024-06-28,hani13@email.com,0836-5323-7829,1
+14,MBR-0014,Dian Jaya,Female,1982-12-01,36-45,Bandung,West Java,Regular,2022-06-04,dian14@email.com,0884-1523-1955,1
+15,MBR-0015,Andri Purnomo,Female,1988-04-25,36-45,Bandung,West Java,Silver,2024-03-27,,0832-5338-8550,1
+16,MBR-0016,Vina Rahman,Male,1998-12-23,25-35,Medan,North Sumatra,Silver,2023-01-02,vina16@email.com,0856-5098-4401,1
+17,MBR-0017,Rini Saputra,Female,1981-08-19,36-45,Denpasar,Bali,Platinum,2022-12-14,rini17@email.com,0819-9710-4925,1
+18,MBR-0018,Dian Jaya,Male,1977-06-26,> 45,Denpasar,Bali,Regular,2023-11-19,dian18@email.com,0893-1064-9732,1
+19,MBR-0019,Rini Santoso,Female,1996-05-06,25-35,Bekasi,West Java,Gold,2022-04-08,rini19@email.com,0860-1592-1782,1
+20,MBR-0020,Vina Iskandar,Male,1988-03-27,36-45,Makassar,South Sulawesi,Regular,2024-05-05,vina20@email.com,0839-4088-2919,1
+21,MBR-0021,Fajar Setiawan,Female,1987-11-12,36-45,North Jakarta,Jakarta,Gold,2023-02-10,fajar21@email.com,0881-3844-6794,1
+22,MBR-0022,Pita Kusuma,Male,1977-12-05,> 45,Bekasi,West Java,Regular,2022-06-27,pita22@email.com,0814-9400-7213,1
+23,MBR-0023,Kartini Dewi,Male,1980-06-25,36-45,South Jakarta,Jakarta,Regular,2024-06-12,,0834-6037-3942,1
+24,MBR-0024,Wawan Sari,Male,2001-11-17,< 25,Central Jakarta,Jakarta,Regular,2024-02-11,wawan24@email.com,0897-2588-4856,1
+25,MBR-0025,Kiki Nugroho,Male,1980-03-25,36-45,Makassar,South Sulawesi,Regular,2023-06-03,kiki25@email.com,0850-1747-7496,1
+26,MBR-0026,Budi Purnomo,Male,1978-01-10,> 45,Bogor,West Java,Regular,2023-08-18,budi26@email.com,0825-9068-8004,1
+27,MBR-0027,Eko Kurniawan,Female,1980-10-22,36-45,Semarang,Central Java,Regular,2023-11-01,eko27@email.com,0814-7171-5434,1
+28,MBR-0028,Nova Heryanto,Male,1971-05-24,> 45,Medan,North Sumatra,Silver,2024-11-15,nova28@email.com,0839-3853-9587,1
+29,MBR-0029,Andri Lestari,Male,1985-11-09,36-45,Depok,West Java,Gold,2022-07-12,andri29@email.com,0865-1070-1470,1
+30,MBR-0030,Mira Rahman,Male,1989-01-09,25-35,Depok,West Java,Gold,2024-05-31,mira30@email.com,0829-1052-1583,1
+31,MBR-0031,Gilang Nurjanah,Female,1974-03-19,> 45,Malang,East Java,Regular,2024-06-09,gilang31@email.com,0826-8834-2490,1
+32,MBR-0032,Xena Iskandar,Male,1984-12-19,36-45,Denpasar,Bali,Regular,2022-07-25,xena32@email.com,0865-4304-3843,1
+33,MBR-0033,Ivan Firmansyah,Male,1981-11-09,36-45,Depok,West Java,Platinum,2024-11-22,ivan33@email.com,0896-9265-9900,1
+34,MBR-0034,Eko Handayani,Male,1984-11-23,36-45,Palembang,South Sumatra,Silver,2024-12-09,eko34@email.com,0881-2187-4958,1
+35,MBR-0035,Qori Hidayat,Female,2001-04-04,< 25,Central Jakarta,Jakarta,Regular,2024-06-13,qori35@email.com,0817-6164-4106,1
+36,MBR-0036,Devi Prasetyo,Male,1987-11-09,36-45,Central Jakarta,Jakarta,Gold,2024-12-22,devi36@email.com,0847-4215-6972,1
+37,MBR-0037,Hani Setiawan,Female,1994-03-23,25-35,Yogyakarta,Yogyakarta,Gold,2023-06-18,hani37@email.com,0835-8412-1913,1
+38,MBR-0038,Budi Dewi,Male,1979-10-03,36-45,Medan,North Sumatra,Regular,2024-01-05,budi38@email.com,0850-7148-5013,1
+39,MBR-0039,Indah Wulandari,Male,1971-01-06,> 45,Surabaya,East Java,Regular,2023-12-05,,0889-5192-2154,1
+40,MBR-0040,Pita Santoso,Female,1977-11-14,> 45,North Jakarta,Jakarta,Platinum,2024-01-28,pita40@email.com,0873-7942-7157,1
+41,MBR-0041,Zidan Aditya,Female,1992-02-09,25-35,Tangerang,Banten,Regular,2022-05-12,zidan41@email.com,0814-4599-5375,1
+42,MBR-0042,Umar Gunawan,Female,1989-10-20,25-35,Malang,East Java,Regular,2024-06-24,umar42@email.com,0895-8286-9552,1
+43,MBR-0043,Budi Aditya,Male,1994-02-24,25-35,Central Jakarta,Jakarta,Regular,2024-10-09,budi43@email.com,0866-7976-6257,1
+44,MBR-0044,Gilang Handayani,Male,1988-07-25,36-45,Surabaya,East Java,Regular,2023-07-27,gilang44@email.com,0868-9029-6545,1
+45,MBR-0045,Maman Hidayah,Male,1973-10-03,> 45,Bekasi,West Java,Silver,2023-01-29,maman45@email.com,0864-1290-1320,1
+46,MBR-0046,Hani Hidayat,Male,1983-11-21,36-45,Bandung,West Java,Regular,2024-05-30,hani46@email.com,0846-4000-3209,1
+47,MBR-0047,Zidan Prasetyo,Male,1996-02-10,25-35,Depok,West Java,Silver,2024-03-01,zidan47@email.com,0890-2577-2272,1
+48,MBR-0048,Rini Jaya,Female,1986-12-06,36-45,Sidoarjo,East Java,Platinum,2022-09-11,rini48@email.com,0814-2144-5109,1
+49,MBR-0049,Erna Nurjanah,Male,1988-10-16,36-45,Surabaya,East Java,Gold,2023-09-20,erna49@email.com,0867-5133-9193,1
+50,MBR-0050,Qori Permata,Female,1988-03-07,36-45,Semarang,Central Java,Gold,2022-09-21,qori50@email.com,0874-4767-6817,1
+51,MBR-0051,Maman Jaya,Male,1984-09-14,36-45,Bekasi,West Java,Gold,2022-01-01,,0853-7546-2349,1
+52,MBR-0052,Agus Wijaya,Male,1997-08-04,25-35,North Jakarta,Jakarta,Regular,2023-02-04,agus52@email.com,0821-4959-5894,1
+53,MBR-0053,Mira Sari,Male,1986-12-10,36-45,Depok,West Java,Gold,2023-01-25,mira53@email.com,0821-2827-6302,1
+54,MBR-0054,Budi Wahyuni,Female,1995-06-17,25-35,South Jakarta,Jakarta,Silver,2023-05-28,budi54@email.com,0871-9884-6725,1
+55,MBR-0055,Nani Dewi,Male,1972-12-11,> 45,Bogor,West Java,Platinum,2023-04-20,nani55@email.com,0836-9570-7957,1
+56,MBR-0056,Ucup Firmansyah,Male,1992-09-06,25-35,Tangerang,Banten,Gold,2023-09-21,ucup56@email.com,0812-1268-6636,1
+57,MBR-0057,Joko Rahman,Female,1972-02-18,> 45,Semarang,Central Java,Platinum,2023-08-23,joko57@email.com,0856-3834-6388,1
+58,MBR-0058,Tari Gunawan,Female,1972-11-11,> 45,Palembang,South Sumatra,Regular,2022-11-19,tari58@email.com,0815-3876-2515,1
+59,MBR-0059,Erna Nurjanah,Female,1994-06-19,25-35,Medan,North Sumatra,Regular,2022-08-04,erna59@email.com,0836-6762-3205,1
+60,MBR-0060,Eko Aditya,Male,1970-06-13,> 45,Semarang,Central Java,Gold,2023-05-01,eko60@email.com,0885-3035-5740,1
+61,MBR-0061,Rini Maulana,Male,1978-11-27,> 45,Bekasi,West Java,Regular,2022-02-25,rini61@email.com,0880-9320-9766,1
+62,MBR-0062,Qori Wulandari,Male,1996-09-18,25-35,Bekasi,West Java,Regular,2023-09-14,qori62@email.com,0865-7289-2515,1
+63,MBR-0063,Wati Rahayu,Female,1984-08-21,36-45,North Jakarta,Jakarta,Silver,2023-09-10,wati63@email.com,0840-9314-1620,1
+64,MBR-0064,Ivan Saputra,Male,1992-09-05,25-35,Solo,Central Java,Platinum,2022-03-24,ivan64@email.com,0818-1246-4540,1
+65,MBR-0065,Vivi Santoso,Female,1982-11-17,36-45,Makassar,South Sulawesi,Silver,2022-01-07,vivi65@email.com,0837-1731-4607,1
+66,MBR-0066,Joko Wijaya,Male,1978-09-15,> 45,Yogyakarta,Yogyakarta,Gold,2022-02-12,,0814-5941-1926,1
+67,MBR-0067,Ogi Kurniawan,Male,1995-06-25,25-35,Denpasar,Bali,Regular,2023-08-06,ogi67@email.com,0883-6711-3451,1
+68,MBR-0068,Tari Kurniawan,Female,1993-09-27,25-35,Surabaya,East Java,Platinum,2024-04-29,tari68@email.com,0896-5324-3909,1
+69,MBR-0069,Gilang Aditya,Female,1975-07-23,> 45,Palembang,South Sumatra,Platinum,2023-06-18,gilang69@email.com,0887-5969-8854,1
+70,MBR-0070,Agus Permata,Male,1986-04-06,36-45,Central Jakarta,Jakarta,Regular,2024-12-18,agus70@email.com,0838-5911-5191,1
+71,MBR-0071,Umar Nurjanah,Female,1995-03-09,25-35,Solo,Central Java,Regular,2022-01-13,umar71@email.com,0829-9961-8596,1
+72,MBR-0072,Dian Astuti,Female,1990-12-21,25-35,Depok,West Java,Regular,2022-10-16,dian72@email.com,0898-1790-9247,1
+73,MBR-0073,Zahra Wulandari,Female,1983-09-04,36-45,Medan,North Sumatra,Regular,2024-05-17,zahra73@email.com,0878-6181-6382,1
+74,MBR-0074,Nani Pratama,Male,1984-11-25,36-45,Malang,East Java,Silver,2022-11-17,nani74@email.com,0841-7677-4769,1
+75,MBR-0075,Vina Hidayah,Male,1973-12-02,> 45,North Jakarta,Jakarta,Platinum,2024-08-22,vina75@email.com,0858-4527-5289,1
+76,MBR-0076,Candra Rahmawati,Male,1981-11-18,36-45,Palembang,South Sumatra,Gold,2024-06-08,candra76@email.com,0850-5538-3762,1
+77,MBR-0077,Nova Wulandari,Female,1993-12-27,25-35,Bekasi,West Java,Silver,2024-06-28,nova77@email.com,0869-4002-8448,1
+78,MBR-0078,Sandi Jaya,Female,1989-09-15,25-35,Makassar,South Sulawesi,Regular,2024-09-18,,0814-8446-4158,1
+79,MBR-0079,Hani Dewi,Female,1970-07-14,> 45,Semarang,Central Java,Regular,2023-02-05,hani79@email.com,0826-2994-9975,1
+80,MBR-0080,Bayu Kusuma,Male,1977-03-19,> 45,Surabaya,East Java,Regular,2023-03-28,bayu80@email.com,0842-1331-6667,1
+81,MBR-0081,Ucup Lestari,Male,1982-01-07,36-45,Malang,East Java,Gold,2023-02-28,ucup81@email.com,0837-9471-1105,1
+82,MBR-0082,Lina Saputra,Female,2000-06-27,< 25,Solo,Central Java,Regular,2023-11-23,lina82@email.com,0841-5788-1284,1
+83,MBR-0083,Pita Nugroho,Male,1980-10-02,36-45,Surabaya,East Java,Silver,2023-08-02,pita83@email.com,0857-6572-4050,1
+84,MBR-0084,Ucup Firmansyah,Female,1989-11-16,25-35,Denpasar,Bali,Regular,2024-08-19,ucup84@email.com,0813-5177-9780,1
+85,MBR-0085,Maman Hidayah,Female,1976-01-14,> 45,Solo,Central Java,Platinum,2022-01-08,maman85@email.com,0832-7105-6880,1
+86,MBR-0086,Xena Rahmawati,Female,1990-12-09,25-35,Medan,North Sumatra,Regular,2023-04-18,xena86@email.com,0895-6058-9823,1
+87,MBR-0087,Fitri Hidayah,Female,1974-02-22,> 45,Surabaya,East Java,Regular,2023-12-06,fitri87@email.com,0859-6256-4618,1
+88,MBR-0088,Putri Lestari,Male,1986-09-13,36-45,Depok,West Java,Platinum,2022-01-15,putri88@email.com,0853-6150-4123,1
+89,MBR-0089,Yudi Astuti,Female,1981-03-23,36-45,Central Jakarta,Jakarta,Platinum,2022-05-07,yudi89@email.com,0829-1539-6000,1
+90,MBR-0090,Wati Firmansyah,Male,1973-03-10,> 45,Solo,Central Java,Gold,2023-06-15,wati90@email.com,0841-6161-4917,1
+91,MBR-0091,Devi Handayani,Female,1997-02-27,25-35,North Jakarta,Jakarta,Gold,2022-12-27,devi91@email.com,0810-4159-6189,1
+92,MBR-0092,Fajar Putri,Female,1978-10-27,> 45,Malang,East Java,Regular,2024-05-26,fajar92@email.com,0875-8432-5600,1
+93,MBR-0093,Andri Susanti,Female,1984-05-17,36-45,South Jakarta,Jakarta,Platinum,2023-03-24,,0853-8652-4362,1
+94,MBR-0094,Galih Kurniawan,Male,1972-04-09,> 45,Palembang,South Sumatra,Regular,2022-05-25,galih94@email.com,0821-3783-1257,1
+95,MBR-0095,Putri Hidayah,Male,1974-02-03,> 45,Central Jakarta,Jakarta,Platinum,2023-07-06,putri95@email.com,0857-7138-3852,1
+96,MBR-0096,Candra Putri,Male,1997-03-16,25-35,Surabaya,East Java,Gold,2024-08-06,candra96@email.com,0851-2248-6807,1
+97,MBR-0097,Lina Purnomo,Female,1972-11-07,> 45,Surabaya,East Java,Regular,2024-11-21,lina97@email.com,0880-6180-4856,1
+98,MBR-0098,Nova Saputra,Male,1987-09-14,36-45,Surabaya,East Java,Regular,2022-03-11,nova98@email.com,0830-8872-2952,1
+99,MBR-0099,Yanti Permata,Male,1978-03-21,> 45,Palembang,South Sumatra,Regular,2023-06-27,yanti99@email.com,0820-4967-4422,1
+100,MBR-0100,Hendra Kusuma,Male,1998-11-20,25-35,Makassar,South Sulawesi,Gold,2023-07-09,hendra100@email.com,0883-5158-9503,1
+101,MBR-0101,Candra Rahman,Female,1992-08-25,25-35,Malang,East Java,Gold,2022-08-11,candra101@email.com,0827-2119-2140,1
+102,MBR-0102,Kartini Handayani,Male,1996-11-10,25-35,Central Jakarta,Jakarta,Regular,2024-02-28,kartini102@email.com,0833-6918-1856,1
+103,MBR-0103,Eko Susanti,Female,1993-03-05,25-35,Denpasar,Bali,Regular,2024-08-06,eko103@email.com,0831-6625-7104,1
+104,MBR-0104,Sandi Handayani,Male,1987-05-08,36-45,Tangerang,Banten,Gold,2022-07-28,sandi104@email.com,0871-3050-8795,1
+105,MBR-0105,Rini Aditya,Female,1981-04-20,36-45,Yogyakarta,Yogyakarta,Regular,2024-12-04,rini105@email.com,0868-5594-1288,1
+106,MBR-0106,Xena Santoso,Female,1978-10-18,> 45,Sidoarjo,East Java,Gold,2022-07-04,xena106@email.com,0827-7375-9406,1
+107,MBR-0107,Kiki Permata,Female,1982-03-27,36-45,Central Jakarta,Jakarta,Gold,2022-07-30,kiki107@email.com,0871-2714-8108,1
+108,MBR-0108,Tono Iskandar,Female,2001-01-20,< 25,North Jakarta,Jakarta,Silver,2024-01-26,tono108@email.com,0841-6648-6305,1
+109,MBR-0109,Galih Rahayu,Male,1980-12-08,36-45,Yogyakarta,Yogyakarta,Gold,2023-03-04,galih109@email.com,0839-8816-1727,1
+110,MBR-0110,Tono Wahyuni,Female,1999-05-28,25-35,South Jakarta,Jakarta,Regular,2023-02-27,tono110@email.com,0885-2420-2369,1
+111,MBR-0111,Yudi Permata,Female,1979-04-19,36-45,Palembang,South Sumatra,Regular,2022-08-06,yudi111@email.com,0820-2122-6430,1
+112,MBR-0112,Fajar Wulandari,Male,2002-02-03,< 25,Medan,North Sumatra,Regular,2024-11-15,fajar112@email.com,0847-8752-4263,1
+113,MBR-0113,Januar Rahmawati,Female,1990-12-06,25-35,Makassar,South Sulawesi,Regular,2023-04-18,januar113@email.com,0828-7685-8604,1
+114,MBR-0114,Erna Aditya,Female,1994-06-03,25-35,Tangerang,Banten,Regular,2023-03-14,erna114@email.com,0872-9516-9750,1
+115,MBR-0115,Budi Nugroho,Female,1973-11-07,> 45,North Jakarta,Jakarta,Silver,2024-04-20,budi115@email.com,0871-1302-4072,1
+116,MBR-0116,Oka Pratama,Male,1994-03-05,25-35,Malang,East Java,Regular,2024-02-24,oka116@email.com,0893-6851-2041,1
+117,MBR-0117,Laras Firmansyah,Male,1982-07-18,36-45,Medan,North Sumatra,Platinum,2022-10-02,laras117@email.com,0811-6165-9793,1
+118,MBR-0118,Umar Susanti,Female,1993-02-08,25-35,Denpasar,Bali,Regular,2024-07-30,umar118@email.com,0857-7401-3576,1
+119,MBR-0119,Budi Pratama,Male,1990-09-27,25-35,Yogyakarta,Yogyakarta,Silver,2022-03-16,budi119@email.com,0815-8743-4049,1
+120,MBR-0120,Kartini Prasetyo,Female,1991-01-07,25-35,Sidoarjo,East Java,Gold,2024-09-08,kartini120@email.com,0882-7494-1555,1
+121,MBR-0121,Mira Hidayah,Female,1979-04-06,36-45,Denpasar,Bali,Regular,2022-08-29,mira121@email.com,0870-9193-2801,1
+122,MBR-0122,Candra Wulandari,Male,1979-07-08,36-45,Malang,East Java,Regular,2022-10-07,candra122@email.com,0891-3340-1348,1
+123,MBR-0123,Qori Astuti,Female,2000-04-13,< 25,Makassar,South Sulawesi,Gold,2023-09-28,qori123@email.com,0822-9457-9186,1
+124,MBR-0124,Ogi Lestari,Female,1984-11-26,36-45,Bekasi,West Java,Regular,2022-01-23,ogi124@email.com,0810-3174-8073,1
+125,MBR-0125,Gilang Santoso,Female,1997-07-24,25-35,Solo,Central Java,Regular,2022-05-18,gilang125@email.com,0854-3688-3314,1
+126,MBR-0126,Yanti Gunawan,Male,1992-07-02,25-35,Semarang,Central Java,Platinum,2023-08-16,yanti126@email.com,0842-3428-2276,1
+127,MBR-0127,Putri Lestari,Female,1976-09-03,> 45,Palembang,South Sumatra,Gold,2022-08-05,putri127@email.com,0848-9269-2610,1
+128,MBR-0128,Dian Heryanto,Male,1978-06-22,> 45,Bandung,West Java,Regular,2024-11-09,dian128@email.com,0843-8043-2170,1
+129,MBR-0129,Nani Hakim,Male,1992-11-23,25-35,Bogor,West Java,Gold,2023-07-06,nani129@email.com,0872-2984-1234,1
+130,MBR-0130,Kartini Kurniawan,Male,1984-06-17,36-45,Makassar,South Sulawesi,Gold,2023-03-21,kartini130@email.com,0885-7285-8301,1
+131,MBR-0131,Lina Susanti,Female,1991-05-27,25-35,Makassar,South Sulawesi,Regular,2022-01-02,lina131@email.com,0885-1779-6558,1
+132,MBR-0132,Zahra Aditya,Male,1989-05-24,25-35,North Jakarta,Jakarta,Regular,2022-04-16,zahra132@email.com,0819-6351-6558,1
+133,MBR-0133,Kiki Susanti,Male,1984-12-14,36-45,Depok,West Java,Regular,2022-04-09,kiki133@email.com,0884-1756-1052,1
+134,MBR-0134,Umar Rahayu,Female,1998-05-23,25-35,Solo,Central Java,Regular,2023-04-04,umar134@email.com,0863-5061-5487,1
+135,MBR-0135,Reza Heryanto,Male,1991-01-01,25-35,North Jakarta,Jakarta,Regular,2022-04-09,reza135@email.com,0894-7524-3986,1
+136,MBR-0136,Oka Kusuma,Male,1985-06-15,36-45,Palembang,South Sumatra,Regular,2023-06-09,oka136@email.com,0861-4327-8343,1
+137,MBR-0137,Tono Putri,Female,1986-06-16,36-45,Tangerang,Banten,Regular,2024-09-24,tono137@email.com,0899-3279-7111,1
+138,MBR-0138,Nani Maulana,Female,1998-09-10,25-35,Yogyakarta,Yogyakarta,Regular,2024-01-04,nani138@email.com,0835-5262-3854,1
+139,MBR-0139,Sari Gunawan,Female,1973-05-14,> 45,Surabaya,East Java,Silver,2022-09-08,sari139@email.com,0861-3885-7402,1
+140,MBR-0140,Galih Saputra,Female,1984-01-01,36-45,Bogor,West Java,Silver,2023-03-22,galih140@email.com,0814-2754-1959,1
+141,MBR-0141,Umar Hakim,Male,1989-04-22,25-35,Sidoarjo,East Java,Platinum,2023-11-11,umar141@email.com,0884-7446-2964,1
+142,MBR-0142,Galih Sari,Female,1981-04-18,36-45,Surabaya,East Java,Platinum,2022-01-12,galih142@email.com,0828-9726-9319,1
+143,MBR-0143,Nani Dewi,Male,1988-03-27,36-45,Central Jakarta,Jakarta,Regular,2023-11-25,nani143@email.com,0843-2882-2061,1
+144,MBR-0144,Mira Jaya,Female,1988-07-21,36-45,Surabaya,East Java,Regular,2023-08-15,mira144@email.com,0859-5418-9718,1
+145,MBR-0145,Fitri Nurjanah,Male,1991-10-01,25-35,Denpasar,Bali,Gold,2022-08-03,fitri145@email.com,0855-3272-4025,1
+146,MBR-0146,Bayu Saputra,Female,1974-07-06,> 45,Denpasar,Bali,Silver,2024-02-24,bayu146@email.com,0851-8386-8152,1
+147,MBR-0147,Mira Firmansyah,Female,1977-02-19,> 45,Bekasi,West Java,Silver,2023-08-27,mira147@email.com,0831-8274-9809,1
+148,MBR-0148,Yudi Sari,Male,1989-01-01,25-35,North Jakarta,Jakarta,Gold,2022-01-14,yudi148@email.com,0816-7968-7174,1
+149,MBR-0149,Tono Hidayat,Female,1977-09-21,> 45,Bekasi,West Java,Silver,2022-09-13,tono149@email.com,0864-8410-4488,1
+150,MBR-0150,Ivan Lestari,Female,1970-05-02,> 45,North Jakarta,Jakarta,Regular,2024-03-18,ivan150@email.com,0832-1525-7533,1
+151,MBR-0151,Kiki Pratama,Female,1983-12-08,36-45,Solo,Central Java,Platinum,2024-11-13,kiki151@email.com,0845-2979-9448,1
+152,MBR-0152,Qori Rahayu,Male,1991-11-05,25-35,Solo,Central Java,Platinum,2022-01-15,qori152@email.com,0867-8778-9953,1
+153,MBR-0153,Lina Saputra,Male,1977-01-13,> 45,Sidoarjo,East Java,Regular,2022-06-07,lina153@email.com,0868-7418-4107,1
+154,MBR-0154,Wawan Dewi,Female,1971-03-10,> 45,Malang,East Java,Gold,2024-03-07,wawan154@email.com,0817-1937-2882,1
+155,MBR-0155,Hendra Hidayat,Male,1972-03-12,> 45,Yogyakarta,Yogyakarta,Regular,2022-12-22,hendra155@email.com,0857-2157-2655,1
+156,MBR-0156,Ivan Putri,Female,1982-11-18,36-45,Surabaya,East Java,Regular,2024-09-19,ivan156@email.com,0874-1229-3111,1
+157,MBR-0157,Januar Wulandari,Female,1989-12-11,25-35,Central Jakarta,Jakarta,Silver,2022-12-19,januar157@email.com,0878-7171-7466,1
+158,MBR-0158,Yudi Susanti,Male,1978-05-14,> 45,Tangerang,Banten,Silver,2024-11-26,yudi158@email.com,0883-2567-4993,1
+159,MBR-0159,Wati Nurjanah,Male,1976-05-08,> 45,Malang,East Java,Gold,2024-03-17,wati159@email.com,0887-8851-9317,1
+160,MBR-0160,Andri Rahayu,Female,1983-12-27,36-45,South Jakarta,Jakarta,Regular,2023-01-09,andri160@email.com,0814-9314-6212,1
+161,MBR-0161,Agus Hidayat,Male,1986-07-07,36-45,Makassar,South Sulawesi,Regular,2022-04-23,agus161@email.com,0893-4004-8029,1
+162,MBR-0162,Galih Susanti,Female,1992-04-21,25-35,Palembang,South Sumatra,Regular,2024-10-24,galih162@email.com,0863-4896-3472,1
+163,MBR-0163,Ivan Rahayu,Female,2001-11-26,< 25,Sidoarjo,East Java,Regular,2023-05-10,ivan163@email.com,0895-5298-1354,1
+164,MBR-0164,Januar Handayani,Female,1985-12-27,36-45,North Jakarta,Jakarta,Silver,2023-02-14,januar164@email.com,0877-8615-3364,1
+165,MBR-0165,Hani Heryanto,Female,1974-07-07,> 45,Solo,Central Java,Regular,2024-07-20,hani165@email.com,0824-2426-3809,1
+166,MBR-0166,Vina Hidayat,Male,1998-08-11,25-35,Malang,East Java,Platinum,2024-05-02,vina166@email.com,0841-8207-7868,1
+167,MBR-0167,Yudi Sari,Female,1974-03-03,> 45,North Jakarta,Jakarta,Platinum,2022-10-16,yudi167@email.com,0851-6219-6638,1
+168,MBR-0168,Devi Rahmawati,Male,1979-09-08,36-45,Malang,East Java,Regular,2022-03-26,devi168@email.com,0844-8871-7741,1
+169,MBR-0169,Kartini Wijaya,Female,1982-05-23,36-45,Yogyakarta,Yogyakarta,Regular,2022-04-20,kartini169@email.com,0822-4490-8274,1
+170,MBR-0170,Candra Hidayat,Male,1994-07-01,25-35,Yogyakarta,Yogyakarta,Regular,2022-03-28,candra170@email.com,0864-8528-4437,1
+171,MBR-0171,Qori Maulana,Female,1970-03-26,> 45,Yogyakarta,Yogyakarta,Regular,2024-03-30,qori171@email.com,0860-3216-4253,1
+172,MBR-0172,Andri Firmansyah,Male,1990-07-22,25-35,Makassar,South Sulawesi,Regular,2023-12-13,andri172@email.com,0856-8690-4048,1
+173,MBR-0173,Vivi Kurniawan,Male,1972-11-24,> 45,Semarang,Central Java,Regular,2024-04-06,vivi173@email.com,0824-6115-2190,1
+174,MBR-0174,Wati Aditya,Male,1972-05-05,> 45,Sidoarjo,East Java,Gold,2023-06-18,wati174@email.com,0868-2922-8340,1
+175,MBR-0175,Laras Purnomo,Male,1995-09-01,25-35,Bekasi,West Java,Platinum,2022-04-12,laras175@email.com,0854-9037-3682,1
+176,MBR-0176,Hani Handayani,Male,2000-01-17,< 25,Depok,West Java,Gold,2023-07-30,hani176@email.com,0892-9967-2529,1
+177,MBR-0177,Devi Gunawan,Female,1990-09-06,25-35,Surabaya,East Java,Regular,2022-12-19,devi177@email.com,0885-2574-5300,1
+178,MBR-0178,Candra Rahayu,Male,2002-01-26,< 25,Tangerang,Banten,Regular,2022-06-20,candra178@email.com,0856-1732-5000,1
+179,MBR-0179,Fitri Maulana,Male,1977-06-26,> 45,Medan,North Sumatra,Regular,2024-09-09,fitri179@email.com,0820-5906-2563,1
+180,MBR-0180,Devi Saputra,Male,2001-04-27,< 25,Malang,East Java,Regular,2023-01-20,devi180@email.com,0829-9943-1174,1
+181,MBR-0181,Sari Jaya,Male,1981-12-28,36-45,Denpasar,Bali,Gold,2024-08-23,sari181@email.com,0874-1432-2974,1
+182,MBR-0182,Kiki Dewi,Male,1982-06-14,36-45,Palembang,South Sumatra,Platinum,2023-01-21,kiki182@email.com,0824-1061-9443,1
+183,MBR-0183,Xena Hidayah,Female,1981-12-17,36-45,Solo,Central Java,Platinum,2024-01-22,xena183@email.com,0848-1092-3565,1
+184,MBR-0184,Oka Lestari,Male,1992-04-18,25-35,Bogor,West Java,Regular,2023-02-04,oka184@email.com,0860-8799-5727,1
+185,MBR-0185,Gilang Rahmawati,Female,2001-05-14,< 25,Makassar,South Sulawesi,Gold,2023-11-27,gilang185@email.com,0896-5182-4499,1
+186,MBR-0186,Oka Aditya,Female,1973-08-09,> 45,Medan,North Sumatra,Silver,2022-01-18,oka186@email.com,0826-8690-4779,1
+187,MBR-0187,Andri Heryanto,Female,2002-05-12,< 25,Medan,North Sumatra,Silver,2023-06-10,andri187@email.com,0855-3254-4183,1
+188,MBR-0188,Joko Kusuma,Female,1999-10-17,25-35,Bekasi,West Java,Silver,2022-08-28,joko188@email.com,0832-8271-5863,1
+189,MBR-0189,Galih Lestari,Female,1995-11-26,25-35,Bogor,West Java,Platinum,2024-06-15,galih189@email.com,0877-8968-2947,1
+190,MBR-0190,Kiki Permata,Female,1974-10-18,> 45,Bekasi,West Java,Regular,2023-06-04,kiki190@email.com,0854-4899-1369,1
+191,MBR-0191,Pita Wahyuni,Male,1996-04-19,25-35,Solo,Central Java,Regular,2024-06-26,pita191@email.com,0883-9524-4062,1
+192,MBR-0192,Nova Sari,Male,1996-07-11,25-35,Yogyakarta,Yogyakarta,Regular,2022-01-04,nova192@email.com,0864-6420-4687,1
+193,MBR-0193,Devi Astuti,Female,1982-01-10,36-45,Depok,West Java,Gold,2024-10-12,devi193@email.com,0885-7051-3885,1
+194,MBR-0194,Hani Hakim,Male,1981-02-13,36-45,Medan,North Sumatra,Regular,2023-01-08,hani194@email.com,0897-2432-9102,1
+195,MBR-0195,Eko Wulandari,Female,1986-09-28,36-45,Yogyakarta,Yogyakarta,Platinum,2024-11-26,eko195@email.com,0878-7844-8124,1
+196,MBR-0196,Xena Wijaya,Male,1976-03-15,> 45,Tangerang,Banten,Gold,2022-08-20,xena196@email.com,0838-9369-4835,1
+197,MBR-0197,Wati Purnomo,Female,1980-05-08,36-45,Tangerang,Banten,Silver,2024-08-15,wati197@email.com,0850-1580-5389,1
+198,MBR-0198,Putri Sari,Female,1976-11-22,> 45,Depok,West Java,Silver,2022-07-31,putri198@email.com,0836-8521-7664,1
+199,MBR-0199,Tari Kusuma,Female,1972-09-07,> 45,Denpasar,Bali,Regular,2022-10-17,tari199@email.com,0830-2905-9553,1
+200,MBR-0200,Maman Wahyuni,Male,1986-11-10,36-45,Semarang,Central Java,Regular,2024-09-17,maman200@email.com,0881-5379-6375,1
+201,MBR-0201,Dian Wulandari,Female,1979-10-06,36-45,Sidoarjo,East Java,Gold,2024-06-07,dian201@email.com,0821-8995-9763,1
+202,MBR-0202,Galih Wulandari,Male,2001-05-24,< 25,Tangerang,Banten,Gold,2023-08-24,galih202@email.com,0880-4960-7768,1
+203,MBR-0203,Citra Hakim,Male,1971-09-08,> 45,South Jakarta,Jakarta,Regular,2022-02-15,citra203@email.com,0823-8416-4305,1
+204,MBR-0204,Andri Nugroho,Male,1974-02-04,> 45,North Jakarta,Jakarta,Silver,2023-07-30,andri204@email.com,0844-8989-6017,1
+205,MBR-0205,Vina Putri,Female,1996-08-10,25-35,South Jakarta,Jakarta,Regular,2022-04-18,vina205@email.com,0881-5658-7661,1
+206,MBR-0206,Kiki Hidayah,Female,1978-04-23,> 45,Central Jakarta,Jakarta,Gold,2022-05-27,kiki206@email.com,0838-7854-9710,1
+207,MBR-0207,Galih Rahmawati,Female,1992-08-04,25-35,Bekasi,West Java,Regular,2022-10-25,galih207@email.com,0821-6996-2231,1
+208,MBR-0208,Maman Putri,Female,1988-06-17,36-45,Surabaya,East Java,Silver,2022-03-27,maman208@email.com,0861-5868-4042,1
+209,MBR-0209,Eko Wulandari,Male,1971-07-02,> 45,Bogor,West Java,Regular,2023-08-20,eko209@email.com,0860-9170-2693,1
+210,MBR-0210,Reza Heryanto,Male,1974-12-17,> 45,Medan,North Sumatra,Gold,2024-01-06,reza210@email.com,0834-6810-4271,1
+211,MBR-0211,Hani Iskandar,Female,1993-12-27,25-35,Yogyakarta,Yogyakarta,Platinum,2022-12-21,hani211@email.com,0865-3627-3248,1
+212,MBR-0212,Ucup Wijaya,Male,1983-07-26,36-45,Bandung,West Java,Regular,2023-11-12,ucup212@email.com,0849-4661-5145,1
+213,MBR-0213,Devi Heryanto,Male,1999-05-03,25-35,Palembang,South Sumatra,Regular,2022-03-19,devi213@email.com,0822-4015-1283,1
+214,MBR-0214,Candra Santoso,Male,1974-06-26,> 45,Central Jakarta,Jakarta,Silver,2022-03-23,candra214@email.com,0888-7604-3854,1
+215,MBR-0215,Qori Heryanto,Male,1976-01-12,> 45,Bekasi,West Java,Regular,2024-07-31,qori215@email.com,0870-7813-4869,1
+216,MBR-0216,Umar Susanti,Female,1981-02-16,36-45,South Jakarta,Jakarta,Platinum,2022-03-25,umar216@email.com,0848-3858-6707,1
+217,MBR-0217,Kiki Heryanto,Male,1986-09-13,36-45,Depok,West Java,Platinum,2024-01-14,kiki217@email.com,0881-4480-5774,1
+218,MBR-0218,Hani Lestari,Male,1999-12-18,25-35,Makassar,South Sulawesi,Platinum,2022-01-15,hani218@email.com,0813-2227-3617,1
+219,MBR-0219,Rini Nugroho,Male,1988-10-09,36-45,Bekasi,West Java,Regular,2022-12-25,rini219@email.com,0891-9564-8263,1
+220,MBR-0220,Zidan Wulandari,Female,1982-08-08,36-45,Yogyakarta,Yogyakarta,Regular,2023-06-25,zidan220@email.com,0833-1847-5321,1
+221,MBR-0221,Reza Maulana,Female,1980-07-03,36-45,Makassar,South Sulawesi,Regular,2024-09-22,reza221@email.com,0883-4083-2377,1
+222,MBR-0222,Zidan Hidayat,Female,1994-08-07,25-35,South Jakarta,Jakarta,Platinum,2024-08-12,zidan222@email.com,0826-4684-4979,1
+223,MBR-0223,Ogi Andrianto,Male,1985-07-16,36-45,Bogor,West Java,Regular,2022-01-02,ogi223@email.com,0817-4157-5399,1
+224,MBR-0224,Januar Sari,Male,1980-11-13,36-45,Tangerang,Banten,Silver,2022-01-29,januar224@email.com,0898-9795-2764,1
+225,MBR-0225,Gilang Rahmawati,Male,1975-09-10,> 45,Palembang,South Sumatra,Regular,2023-10-05,gilang225@email.com,0874-1381-6653,1
+226,MBR-0226,Ogi Jaya,Female,1990-12-24,25-35,Yogyakarta,Yogyakarta,Regular,2022-05-18,ogi226@email.com,0861-1307-9627,1
+227,MBR-0227,Nani Rahman,Female,1974-01-01,> 45,Bogor,West Java,Platinum,2024-03-01,nani227@email.com,0810-2023-9916,1
+228,MBR-0228,Maman Wijaya,Male,1970-11-12,> 45,Yogyakarta,Yogyakarta,Platinum,2024-10-14,maman228@email.com,0863-1196-1290,1
+229,MBR-0229,Zahra Purnomo,Male,1985-02-26,36-45,Semarang,Central Java,Regular,2022-11-07,zahra229@email.com,0825-1335-9196,1
+230,MBR-0230,Ucup Kusuma,Female,1982-04-26,36-45,Sidoarjo,East Java,Gold,2024-05-20,ucup230@email.com,0831-8814-9504,1
+231,MBR-0231,Lina Susanti,Female,1998-08-26,25-35,Semarang,Central Java,Gold,2022-01-07,lina231@email.com,0871-4236-8488,1
+232,MBR-0232,Zahra Sari,Male,1973-01-23,> 45,Denpasar,Bali,Platinum,2023-04-24,zahra232@email.com,0897-7592-5926,1
+233,MBR-0233,Citra Jaya,Male,1986-04-26,36-45,Depok,West Java,Regular,2023-12-23,citra233@email.com,0837-6564-7321,1
+234,MBR-0234,Yudi Kusuma,Female,1989-06-08,25-35,Denpasar,Bali,Gold,2023-10-11,yudi234@email.com,0846-1343-8304,1
+235,MBR-0235,Fajar Nurjanah,Female,1991-11-06,25-35,North Jakarta,Jakarta,Platinum,2024-02-28,fajar235@email.com,0845-6746-1690,1
+236,MBR-0236,Wawan Putri,Female,1990-06-14,25-35,Yogyakarta,Yogyakarta,Platinum,2023-09-13,wawan236@email.com,0884-8420-5483,1
+237,MBR-0237,Oka Andrianto,Male,1971-02-28,> 45,Malang,East Java,Regular,2022-04-29,oka237@email.com,0885-7512-7696,1
+238,MBR-0238,Yanti Hakim,Female,1994-08-09,25-35,Solo,Central Java,Regular,2024-10-31,yanti238@email.com,0872-8826-4870,1
+239,MBR-0239,Joko Santoso,Female,1978-03-20,> 45,Tangerang,Banten,Regular,2023-02-18,joko239@email.com,0892-9807-9728,1
+240,MBR-0240,Kiki Purnomo,Female,1997-10-02,25-35,Central Jakarta,Jakarta,Regular,2023-10-17,kiki240@email.com,0882-4312-8174,1
+241,MBR-0241,Zidan Wijaya,Male,1985-06-14,36-45,Semarang,Central Java,Regular,2024-12-21,zidan241@email.com,0819-2794-8012,1
+242,MBR-0242,Joko Putri,Female,1987-02-23,36-45,Bandung,West Java,Regular,2022-06-30,joko242@email.com,0833-5603-3655,1
+243,MBR-0243,Andri Nurjanah,Female,1979-09-14,36-45,Bandung,West Java,Regular,2024-11-23,andri243@email.com,0876-9523-9096,1
+244,MBR-0244,Putri Prasetyo,Male,1999-08-28,25-35,Makassar,South Sulawesi,Regular,2023-03-03,putri244@email.com,0856-1747-7270,1
+245,MBR-0245,Januar Permata,Female,1985-09-11,36-45,Denpasar,Bali,Platinum,2024-11-10,januar245@email.com,0847-4354-3816,1
+246,MBR-0246,Hani Setiawan,Male,1976-04-01,> 45,Semarang,Central Java,Gold,2024-03-14,hani246@email.com,0883-3472-6145,1
+247,MBR-0247,Vivi Sari,Male,2002-03-18,< 25,Yogyakarta,Yogyakarta,Regular,2022-10-25,vivi247@email.com,0827-9513-5689,1
+248,MBR-0248,Sandi Astuti,Female,1976-07-21,> 45,Sidoarjo,East Java,Regular,2024-11-09,sandi248@email.com,0895-3564-8337,1
+249,MBR-0249,Tari Purnomo,Male,1988-01-17,36-45,Makassar,South Sulawesi,Regular,2023-07-29,tari249@email.com,0847-3396-8289,1
+250,MBR-0250,Vina Rahayu,Male,1994-03-25,25-35,South Jakarta,Jakarta,Platinum,2022-03-11,vina250@email.com,0835-5765-6422,1
+251,MBR-0251,Mira Hidayah,Female,1990-02-09,25-35,Bekasi,West Java,Regular,2024-11-03,mira251@email.com,0874-6608-3818,1
+252,MBR-0252,Kartini Firmansyah,Female,1986-02-18,36-45,Tangerang,Banten,Regular,2023-12-26,kartini252@email.com,0885-3785-7166,1
+253,MBR-0253,Yudi Prasetyo,Female,1995-09-27,25-35,Surabaya,East Java,Platinum,2022-05-10,yudi253@email.com,0892-7005-6802,1
+254,MBR-0254,Laras Hidayah,Male,1973-07-24,> 45,Tangerang,Banten,Regular,2022-03-28,laras254@email.com,0850-3823-1500,1
+255,MBR-0255,Rini Kurniawan,Female,1998-01-12,25-35,Tangerang,Banten,Regular,2024-04-25,rini255@email.com,0895-8199-9636,1
+256,MBR-0256,Xena Hidayat,Female,1979-11-27,36-45,Makassar,South Sulawesi,Regular,2022-07-11,xena256@email.com,0887-1832-1556,1
+257,MBR-0257,Candra Nugroho,Male,1989-12-23,25-35,Solo,Central Java,Platinum,2022-04-10,candra257@email.com,0819-4753-4980,1
+258,MBR-0258,Oka Kurniawan,Female,1998-06-15,25-35,Surabaya,East Java,Regular,2024-04-21,oka258@email.com,0843-6653-8704,1
+259,MBR-0259,Oka Kusuma,Female,1984-09-16,36-45,Bandung,West Java,Regular,2024-08-15,oka259@email.com,0865-6701-1869,1
+260,MBR-0260,Qori Wahyuni,Female,2000-04-28,< 25,Bogor,West Java,Silver,2022-03-03,qori260@email.com,0837-7722-1579,1
+261,MBR-0261,Citra Sari,Male,1984-07-13,36-45,Tangerang,Banten,Platinum,2024-05-30,citra261@email.com,0868-6527-5211,1
+262,MBR-0262,Fajar Rahayu,Female,1973-08-24,> 45,Denpasar,Bali,Regular,2022-10-04,fajar262@email.com,0877-6422-1829,1
+263,MBR-0263,Zidan Hidayat,Male,1973-04-13,> 45,Medan,North Sumatra,Regular,2023-03-15,zidan263@email.com,0882-5227-3430,1
+264,MBR-0264,Devi Purnomo,Male,1976-02-05,> 45,Makassar,South Sulawesi,Regular,2023-06-06,devi264@email.com,0885-9214-3003,1
+265,MBR-0265,Rini Hidayah,Female,2002-11-04,< 25,Bandung,West Java,Regular,2023-05-20,rini265@email.com,0812-6114-7418,1
+266,MBR-0266,Gilang Susanti,Male,1977-05-03,> 45,Denpasar,Bali,Gold,2024-07-22,gilang266@email.com,0891-2268-2767,1
+267,MBR-0267,Kiki Lestari,Female,1983-05-11,36-45,North Jakarta,Jakarta,Gold,2022-01-17,kiki267@email.com,0851-6280-7714,1
+268,MBR-0268,Devi Andrianto,Male,2000-08-21,< 25,Medan,North Sumatra,Regular,2023-08-12,devi268@email.com,0885-5270-2824,1
+269,MBR-0269,Joko Astuti,Female,1987-06-16,36-45,North Jakarta,Jakarta,Regular,2024-06-30,joko269@email.com,0887-3986-3601,1
+270,MBR-0270,Candra Setiawan,Female,1977-03-17,> 45,Malang,East Java,Platinum,2022-08-05,candra270@email.com,0843-8080-7818,1
+271,MBR-0271,Pita Firmansyah,Female,1973-09-23,> 45,Denpasar,Bali,Platinum,2022-12-17,pita271@email.com,0862-4070-9072,1
+272,MBR-0272,Wawan Susanti,Male,1979-08-02,36-45,Sidoarjo,East Java,Regular,2024-10-15,wawan272@email.com,0844-9521-2218,1
+273,MBR-0273,Nani Nurjanah,Male,1984-06-13,36-45,Bekasi,West Java,Platinum,2023-04-12,nani273@email.com,0831-1924-6955,1
+274,MBR-0274,Ivan Hidayat,Female,1988-03-20,36-45,Makassar,South Sulawesi,Gold,2023-07-14,ivan274@email.com,0858-6392-4472,1
+275,MBR-0275,Zahra Nugroho,Female,1975-10-01,> 45,Surabaya,East Java,Regular,2024-03-04,zahra275@email.com,0816-6193-9970,1
+276,MBR-0276,Umar Jaya,Female,1989-05-15,25-35,Bandung,West Java,Regular,2022-07-31,umar276@email.com,0837-2570-3821,1
+277,MBR-0277,Qori Aditya,Female,2000-04-25,< 25,Sidoarjo,East Java,Regular,2024-11-29,qori277@email.com,0850-6644-7055,1
+278,MBR-0278,Fajar Heryanto,Female,1997-05-21,25-35,Yogyakarta,Yogyakarta,Regular,2022-06-18,fajar278@email.com,0843-8631-4627,1
+279,MBR-0279,Bayu Kurniawan,Female,1992-10-15,25-35,Surabaya,East Java,Silver,2023-05-29,bayu279@email.com,0848-3952-8880,1
+280,MBR-0280,Citra Susanti,Male,2000-01-17,< 25,Palembang,South Sumatra,Regular,2022-04-15,citra280@email.com,0876-7340-3263,1
+281,MBR-0281,Xena Pratama,Female,1994-03-05,25-35,Denpasar,Bali,Regular,2022-02-11,xena281@email.com,0877-1169-8867,1
+282,MBR-0282,Sandi Sari,Male,1972-06-15,> 45,Tangerang,Banten,Platinum,2024-11-22,sandi282@email.com,0867-7717-5626,1
+283,MBR-0283,Candra Wahyuni,Female,1999-02-14,25-35,Central Jakarta,Jakarta,Platinum,2022-08-19,candra283@email.com,0859-5277-9687,1
+284,MBR-0284,Laras Nugroho,Female,1981-08-01,36-45,Medan,North Sumatra,Regular,2022-02-26,laras284@email.com,0837-1102-5151,1
+285,MBR-0285,Xena Heryanto,Male,1997-04-18,25-35,Central Jakarta,Jakarta,Silver,2023-09-09,xena285@email.com,0892-2966-9645,1
+286,MBR-0286,Zidan Susanti,Male,2002-11-23,< 25,Yogyakarta,Yogyakarta,Platinum,2023-06-17,zidan286@email.com,0831-5574-3922,1
+287,MBR-0287,Vina Wulandari,Male,1980-10-17,36-45,Bogor,West Java,Regular,2024-05-09,vina287@email.com,0899-5969-5374,1
+288,MBR-0288,Devi Jaya,Male,1979-07-13,36-45,Tangerang,Banten,Platinum,2022-07-04,devi288@email.com,0815-4421-4677,1
+289,MBR-0289,Indah Wulandari,Male,2000-05-26,< 25,Central Jakarta,Jakarta,Gold,2024-01-07,indah289@email.com,0856-6247-5171,1
+290,MBR-0290,Kartini Maulana,Female,1984-06-08,36-45,Surabaya,East Java,Regular,2023-08-01,kartini290@email.com,0852-1980-9239,1
+291,MBR-0291,Vina Iskandar,Male,2001-12-15,< 25,Solo,Central Java,Regular,2023-08-07,vina291@email.com,0838-7093-2656,1
+292,MBR-0292,Ogi Setiawan,Female,1998-08-16,25-35,Bekasi,West Java,Platinum,2024-07-01,ogi292@email.com,0894-9745-3401,1
+293,MBR-0293,Januar Hidayat,Female,1980-01-19,36-45,Central Jakarta,Jakarta,Regular,2024-12-25,januar293@email.com,0858-5349-5681,1
+294,MBR-0294,Lina Pratama,Female,2000-10-26,< 25,Makassar,South Sulawesi,Platinum,2022-12-22,lina294@email.com,0854-1327-3495,1
+295,MBR-0295,Indah Nurjanah,Female,1979-03-22,36-45,Depok,West Java,Regular,2023-07-18,indah295@email.com,0843-4612-1187,1
+296,MBR-0296,Nova Wulandari,Female,1986-09-26,36-45,Solo,Central Java,Platinum,2023-09-21,nova296@email.com,0876-3094-7216,1
+297,MBR-0297,Zidan Santoso,Male,1976-11-14,> 45,Semarang,Central Java,Regular,2023-10-18,zidan297@email.com,0890-4588-5927,1
+298,MBR-0298,Lina Susanti,Female,1980-08-04,36-45,Yogyakarta,Yogyakarta,Silver,2023-06-10,lina298@email.com,0855-7408-9175,1
+299,MBR-0299,Vivi Hidayah,Male,1974-06-15,> 45,Bogor,West Java,Regular,2022-01-29,vivi299@email.com,0888-2686-5911,1
+300,MBR-0300,Zahra Lestari,Male,1984-04-02,36-45,North Jakarta,Jakarta,Silver,2022-09-04,zahra300@email.com,0822-2248-1960,1
+301,MBR-0301,Gilang Pratama,Male,1996-12-12,25-35,Solo,Central Java,Regular,2024-01-12,gilang301@email.com,0836-5825-6119,1
+302,MBR-0302,Januar Handayani,Female,1995-08-27,25-35,South Jakarta,Jakarta,Regular,2023-02-18,januar302@email.com,0890-4064-3074,1
+303,MBR-0303,Fitri Andrianto,Female,1995-09-08,25-35,Denpasar,Bali,Regular,2023-01-30,fitri303@email.com,0870-1726-7459,1
+304,MBR-0304,Sandi Purnomo,Male,1972-05-16,> 45,South Jakarta,Jakarta,Platinum,2024-06-28,sandi304@email.com,0833-6062-5204,1
+305,MBR-0305,Zahra Gunawan,Male,1986-06-16,36-45,Central Jakarta,Jakarta,Regular,2022-06-15,zahra305@email.com,0885-9172-8633,1
+306,MBR-0306,Tono Firmansyah,Male,1995-11-03,25-35,Depok,West Java,Silver,2022-09-25,tono306@email.com,0895-5915-3006,1
+307,MBR-0307,Devi Rahman,Male,1995-12-18,25-35,Makassar,South Sulawesi,Regular,2022-05-20,devi307@email.com,0810-6930-5330,1
+308,MBR-0308,Pita Rahayu,Male,1985-03-10,36-45,Medan,North Sumatra,Platinum,2023-11-24,pita308@email.com,0857-5711-8526,1
+309,MBR-0309,Kartini Kusuma,Female,1976-07-09,> 45,Depok,West Java,Regular,2022-02-06,kartini309@email.com,0865-6323-1338,1
+310,MBR-0310,Zahra Andrianto,Male,1995-04-09,25-35,Makassar,South Sulawesi,Regular,2023-01-09,zahra310@email.com,0811-1912-3075,1
+311,MBR-0311,Joko Saputra,Male,1994-02-06,25-35,Surabaya,East Java,Platinum,2022-01-18,joko311@email.com,0830-3302-6768,1
+312,MBR-0312,Joko Wahyuni,Female,1978-06-27,> 45,Tangerang,Banten,Platinum,2023-04-30,joko312@email.com,0899-8377-2673,1
+313,MBR-0313,Laras Iskandar,Female,1993-09-07,25-35,Malang,East Java,Regular,2023-12-10,laras313@email.com,0832-2194-5069,1
+314,MBR-0314,Januar Purnomo,Female,1989-07-16,25-35,Depok,West Java,Silver,2023-11-17,januar314@email.com,0897-7584-8679,1
+315,MBR-0315,Lina Firmansyah,Male,1972-07-05,> 45,Surabaya,East Java,Regular,2022-11-23,lina315@email.com,0863-1672-4700,1
+316,MBR-0316,Hani Astuti,Female,1977-08-20,> 45,Bekasi,West Java,Silver,2024-09-04,hani316@email.com,0866-3318-2796,1
+317,MBR-0317,Gilang Wahyuni,Female,1981-09-14,36-45,Malang,East Java,Gold,2024-09-09,gilang317@email.com,0881-9113-9730,1
+318,MBR-0318,Pita Aditya,Female,1990-05-14,25-35,Bekasi,West Java,Regular,2024-12-05,pita318@email.com,0862-3884-5880,1
+319,MBR-0319,Wati Sari,Male,1988-07-15,36-45,Makassar,South Sulawesi,Regular,2024-04-19,wati319@email.com,0836-1527-4055,1
+320,MBR-0320,Sandi Susanti,Male,2000-10-12,< 25,Palembang,South Sumatra,Regular,2023-02-15,sandi320@email.com,0841-1958-6808,1
+321,MBR-0321,Budi Wahyuni,Female,1990-12-03,25-35,Solo,Central Java,Regular,2022-12-22,budi321@email.com,0848-6225-6533,1
+322,MBR-0322,Candra Andrianto,Female,1974-07-04,> 45,Tangerang,Banten,Platinum,2023-10-26,candra322@email.com,0898-6347-7160,1
+323,MBR-0323,Candra Wulandari,Female,1982-01-15,36-45,Denpasar,Bali,Gold,2023-07-06,candra323@email.com,0848-9850-8302,1
+324,MBR-0324,Rini Hakim,Female,2000-06-22,< 25,Semarang,Central Java,Platinum,2023-05-13,rini324@email.com,0826-7225-4878,1
+325,MBR-0325,Nani Saputra,Female,1989-03-08,25-35,Yogyakarta,Yogyakarta,Silver,2023-07-26,nani325@email.com,0830-1093-2676,1
+326,MBR-0326,Xena Gunawan,Female,1975-04-25,> 45,Makassar,South Sulawesi,Regular,2024-11-11,xena326@email.com,0827-4756-1030,1
+327,MBR-0327,Yanti Lestari,Male,1984-07-03,36-45,Bandung,West Java,Silver,2022-05-13,yanti327@email.com,0855-8996-9724,1
+328,MBR-0328,Wati Hidayah,Male,1982-07-12,36-45,Central Jakarta,Jakarta,Regular,2022-04-06,wati328@email.com,0847-4124-5239,1
+329,MBR-0329,Erna Wijaya,Female,1974-08-24,> 45,Palembang,South Sumatra,Gold,2022-12-15,erna329@email.com,0873-8200-4582,1
+330,MBR-0330,Wati Permata,Female,1989-05-11,25-35,Malang,East Java,Gold,2024-02-20,wati330@email.com,0860-3753-2457,1
+331,MBR-0331,Rini Rahayu,Female,1987-04-12,36-45,Denpasar,Bali,Regular,2024-12-20,rini331@email.com,0893-4210-4318,1
+332,MBR-0332,Umar Rahman,Male,1997-06-27,25-35,Bogor,West Java,Regular,2023-08-28,umar332@email.com,0811-3693-4260,1
+333,MBR-0333,Putri Maulana,Male,1991-04-05,25-35,Yogyakarta,Yogyakarta,Regular,2023-07-30,putri333@email.com,0879-9990-4840,1
+334,MBR-0334,Xena Prasetyo,Male,1991-06-15,25-35,Palembang,South Sumatra,Gold,2024-06-03,xena334@email.com,0822-5539-2190,1
+335,MBR-0335,Yudi Putri,Male,1990-11-23,25-35,Depok,West Java,Regular,2024-02-14,yudi335@email.com,0882-2728-6563,1
+336,MBR-0336,Putri Hidayah,Female,1986-05-07,36-45,Denpasar,Bali,Regular,2024-01-29,putri336@email.com,0863-9271-3275,1
+337,MBR-0337,Candra Wulandari,Male,1987-04-20,36-45,Yogyakarta,Yogyakarta,Gold,2022-09-20,candra337@email.com,0835-1055-4446,1
+338,MBR-0338,Joko Handayani,Female,1974-11-18,> 45,Bogor,West Java,Silver,2023-07-16,joko338@email.com,0865-1667-8385,1
+339,MBR-0339,Dian Putri,Male,1986-08-04,36-45,Sidoarjo,East Java,Regular,2022-09-29,dian339@email.com,0834-2646-6447,1
+340,MBR-0340,Kiki Hakim,Male,1993-04-05,25-35,Tangerang,Banten,Regular,2022-11-19,kiki340@email.com,0899-3319-3851,1
+341,MBR-0341,Eko Susanti,Male,1986-06-06,36-45,Bogor,West Java,Regular,2023-10-30,eko341@email.com,0839-2858-6102,1
+342,MBR-0342,Tono Permata,Male,1977-03-26,> 45,Palembang,South Sumatra,Regular,2023-06-29,tono342@email.com,0823-6981-6734,1
+343,MBR-0343,Vina Pratama,Female,1990-06-02,25-35,Surabaya,East Java,Regular,2024-04-07,vina343@email.com,0843-1833-2884,1
+344,MBR-0344,Nani Susanti,Male,1986-08-01,36-45,Malang,East Java,Regular,2024-11-01,nani344@email.com,0853-4832-6518,1
+345,MBR-0345,Mira Jaya,Female,1974-11-06,> 45,Bogor,West Java,Platinum,2024-11-15,mira345@email.com,0882-9037-5721,1
+346,MBR-0346,Januar Wahyuni,Female,1980-06-11,36-45,Tangerang,Banten,Regular,2023-10-31,januar346@email.com,0861-1034-7806,1
+347,MBR-0347,Januar Hidayat,Female,1999-09-23,25-35,South Jakarta,Jakarta,Platinum,2022-01-20,januar347@email.com,0846-3589-9010,1
+348,MBR-0348,Sari Prasetyo,Male,1978-06-02,> 45,Surabaya,East Java,Regular,2024-01-08,sari348@email.com,0867-4710-9594,1
+349,MBR-0349,Vina Kusuma,Male,1985-02-09,36-45,Central Jakarta,Jakarta,Regular,2023-01-01,vina349@email.com,0880-7548-8260,1
+350,MBR-0350,Reza Saputra,Male,1980-03-20,36-45,Sidoarjo,East Java,Regular,2023-01-24,reza350@email.com,0816-4356-5442,1
+351,MBR-0351,Reza Jaya,Female,2002-05-25,< 25,Yogyakarta,Yogyakarta,Regular,2024-06-17,reza351@email.com,0898-8295-1905,1
+352,MBR-0352,Laras Hidayat,Male,1971-08-15,> 45,Bogor,West Java,Regular,2023-03-01,laras352@email.com,0863-9921-2416,1
+353,MBR-0353,Umar Putri,Female,1979-03-03,36-45,Depok,West Java,Regular,2023-08-01,umar353@email.com,0823-5495-7763,1
+354,MBR-0354,Ucup Permata,Male,1978-07-04,> 45,Palembang,South Sumatra,Gold,2022-12-04,ucup354@email.com,0813-2870-8368,1
+355,MBR-0355,Yanti Setiawan,Female,1993-10-24,25-35,Bekasi,West Java,Regular,2024-06-03,yanti355@email.com,0856-7425-5347,1
+356,MBR-0356,Ucup Jaya,Female,1986-02-25,36-45,Yogyakarta,Yogyakarta,Regular,2023-12-20,ucup356@email.com,0884-6846-5427,1
+357,MBR-0357,Indah Wahyuni,Female,1982-05-12,36-45,Bandung,West Java,Silver,2023-12-14,indah357@email.com,0812-6331-7023,1
+358,MBR-0358,Januar Putri,Male,1983-01-11,36-45,Yogyakarta,Yogyakarta,Regular,2023-02-10,januar358@email.com,0810-8634-6016,1
+359,MBR-0359,Candra Rahmawati,Female,1995-05-20,25-35,Bogor,West Java,Regular,2023-06-05,candra359@email.com,0812-5469-3103,1
+360,MBR-0360,Zahra Aditya,Male,1982-03-10,36-45,Medan,North Sumatra,Silver,2023-02-25,zahra360@email.com,0865-2899-8294,1
+361,MBR-0361,Wati Kusuma,Female,1974-03-10,> 45,Surabaya,East Java,Regular,2023-12-28,wati361@email.com,0876-9998-8570,1
+362,MBR-0362,Januar Heryanto,Male,2000-03-12,< 25,Sidoarjo,East Java,Regular,2023-03-31,januar362@email.com,0895-6408-1034,1
+363,MBR-0363,Kartini Rahayu,Male,1977-05-26,> 45,Medan,North Sumatra,Regular,2023-12-04,kartini363@email.com,0836-9011-3048,1
+364,MBR-0364,Candra Kurniawan,Female,1980-02-04,36-45,Sidoarjo,East Java,Regular,2024-03-29,candra364@email.com,0854-4687-3666,1
+365,MBR-0365,Fitri Setiawan,Male,1990-03-15,25-35,Makassar,South Sulawesi,Regular,2023-10-19,fitri365@email.com,0833-3342-8271,1
+366,MBR-0366,Eko Wahyuni,Female,1998-12-25,25-35,Sidoarjo,East Java,Platinum,2022-04-22,eko366@email.com,0893-6115-4348,1
+367,MBR-0367,Kiki Jaya,Male,1983-11-14,36-45,Palembang,South Sumatra,Regular,2022-01-27,kiki367@email.com,0823-7118-4929,1
+368,MBR-0368,Wawan Wulandari,Female,1984-05-22,36-45,Depok,West Java,Regular,2024-05-28,wawan368@email.com,0887-5502-2456,1
+369,MBR-0369,Budi Hakim,Female,1978-12-10,> 45,Malang,East Java,Regular,2024-12-03,budi369@email.com,0824-2729-2505,1
+370,MBR-0370,Vina Saputra,Female,1976-02-14,> 45,Tangerang,Banten,Silver,2024-04-06,vina370@email.com,0812-3742-5308,1
+371,MBR-0371,Galih Kurniawan,Female,1990-03-05,25-35,Bekasi,West Java,Regular,2023-07-30,galih371@email.com,0821-6954-9812,1
+372,MBR-0372,Galih Rahayu,Male,1993-04-11,25-35,Surabaya,East Java,Regular,2022-08-14,galih372@email.com,0816-3666-8021,1
+373,MBR-0373,Lina Hakim,Male,1975-08-18,> 45,Malang,East Java,Gold,2023-08-09,lina373@email.com,0862-4294-5515,1
+374,MBR-0374,Umar Wahyuni,Female,1983-03-01,36-45,Central Jakarta,Jakarta,Regular,2022-01-05,umar374@email.com,0896-5155-2553,1
+375,MBR-0375,Nova Santoso,Female,1973-11-18,> 45,Yogyakarta,Yogyakarta,Regular,2024-11-03,nova375@email.com,0876-2770-4498,1
+376,MBR-0376,Wati Lestari,Female,1980-07-22,36-45,Bogor,West Java,Gold,2022-02-19,wati376@email.com,0877-6962-8876,1
+377,MBR-0377,Qori Kusuma,Female,1991-11-05,25-35,Medan,North Sumatra,Regular,2022-05-29,qori377@email.com,0873-5292-6351,1
+378,MBR-0378,Mira Kusuma,Male,1993-11-22,25-35,Tangerang,Banten,Regular,2022-10-23,mira378@email.com,0894-4941-1268,1
+379,MBR-0379,Wawan Astuti,Female,1984-01-25,36-45,Denpasar,Bali,Gold,2022-08-09,wawan379@email.com,0840-9445-4312,1
+380,MBR-0380,Januar Saputra,Female,1985-03-25,36-45,Bogor,West Java,Regular,2024-06-28,januar380@email.com,0862-4096-9676,1
+381,MBR-0381,Sari Astuti,Female,1991-03-06,25-35,Yogyakarta,Yogyakarta,Gold,2022-12-24,sari381@email.com,0827-8911-8692,1
+382,MBR-0382,Kartini Permata,Male,1983-07-08,36-45,Semarang,Central Java,Platinum,2024-05-30,kartini382@email.com,0854-8200-3787,1
+383,MBR-0383,Galih Dewi,Male,1973-04-08,> 45,Malang,East Java,Silver,2022-07-02,galih383@email.com,0846-1599-6005,1
+384,MBR-0384,Lina Prasetyo,Male,1995-03-21,25-35,Solo,Central Java,Regular,2022-08-28,lina384@email.com,0886-6808-5949,1
+385,MBR-0385,Eko Jaya,Male,1990-02-22,25-35,Solo,Central Java,Gold,2024-10-31,eko385@email.com,0865-3713-5525,1
+386,MBR-0386,Galih Heryanto,Female,1976-11-24,> 45,Tangerang,Banten,Regular,2024-10-03,galih386@email.com,0853-7526-7859,1
+387,MBR-0387,Dian Dewi,Male,1995-01-07,25-35,Makassar,South Sulawesi,Platinum,2022-07-26,dian387@email.com,0866-6140-3118,1
+388,MBR-0388,Umar Wahyuni,Female,1985-06-14,36-45,North Jakarta,Jakarta,Regular,2023-11-05,umar388@email.com,0880-4212-5758,1
+389,MBR-0389,Budi Wijaya,Male,1996-06-26,25-35,Solo,Central Java,Silver,2022-10-17,budi389@email.com,0851-8530-6760,1
+390,MBR-0390,Rini Rahman,Male,2000-06-22,< 25,Tangerang,Banten,Silver,2022-11-28,rini390@email.com,0856-1339-2855,1
+391,MBR-0391,Yanti Handayani,Female,1988-09-19,36-45,Surabaya,East Java,Regular,2024-05-05,yanti391@email.com,0877-2661-8415,1
+392,MBR-0392,Tono Saputra,Male,1974-05-12,> 45,Medan,North Sumatra,Gold,2022-06-16,tono392@email.com,0865-6834-2772,1
+393,MBR-0393,Xena Astuti,Male,1990-08-11,25-35,Tangerang,Banten,Regular,2023-05-27,xena393@email.com,0886-1778-1065,1
+394,MBR-0394,Pita Permata,Female,1992-04-03,25-35,Denpasar,Bali,Platinum,2024-10-19,pita394@email.com,0829-3363-4154,1
+395,MBR-0395,Dian Astuti,Male,2002-06-02,< 25,Bekasi,West Java,Regular,2023-06-07,dian395@email.com,0811-6745-6851,1
+396,MBR-0396,Gilang Dewi,Male,1989-06-05,25-35,Bekasi,West Java,Regular,2022-04-07,gilang396@email.com,0891-6308-9482,1
+397,MBR-0397,Pita Rahayu,Male,1988-02-22,36-45,Sidoarjo,East Java,Regular,2024-01-09,pita397@email.com,0869-8525-8729,1
+398,MBR-0398,Umar Rahmawati,Female,1982-08-09,36-45,Bogor,West Java,Platinum,2024-06-05,umar398@email.com,0820-7182-5482,1
+399,MBR-0399,Xena Rahayu,Male,1976-10-14,> 45,South Jakarta,Jakarta,Regular,2023-08-07,xena399@email.com,0848-2160-5034,1
+400,MBR-0400,Fitri Permata,Female,1997-06-12,25-35,Yogyakarta,Yogyakarta,Silver,2023-07-25,fitri400@email.com,0894-5135-7576,1
+401,MBR-0401,Ucup Rahmawati,Male,1998-05-21,25-35,Malang,East Java,Silver,2024-12-03,ucup401@email.com,0880-2373-4823,1
+402,MBR-0402,Tono Aditya,Female,1976-10-03,> 45,Yogyakarta,Yogyakarta,Platinum,2022-05-03,tono402@email.com,0813-3849-9240,1
+403,MBR-0403,Umar Hakim,Female,1986-05-08,36-45,Solo,Central Java,Regular,2024-11-16,umar403@email.com,0811-7240-8683,1
+404,MBR-0404,Ivan Wijaya,Female,1996-04-07,25-35,Bekasi,West Java,Regular,2022-10-29,ivan404@email.com,0850-2985-9232,1
+405,MBR-0405,Zidan Rahmawati,Male,1989-03-17,25-35,South Jakarta,Jakarta,Platinum,2024-06-11,zidan405@email.com,0845-1623-5460,1
+406,MBR-0406,Tono Maulana,Male,1980-08-12,36-45,Tangerang,Banten,Regular,2023-10-28,tono406@email.com,0865-6365-8624,1
+407,MBR-0407,Maman Santoso,Male,1974-05-26,> 45,Makassar,South Sulawesi,Gold,2024-01-21,maman407@email.com,0810-9560-8259,1
+408,MBR-0408,Devi Andrianto,Male,1974-04-22,> 45,Bekasi,West Java,Platinum,2023-03-24,devi408@email.com,0827-7985-9536,1
+409,MBR-0409,Ucup Wahyuni,Male,1993-08-23,25-35,Denpasar,Bali,Regular,2022-11-03,ucup409@email.com,0863-7297-3516,1
+410,MBR-0410,Tari Permata,Female,1983-04-11,36-45,Solo,Central Java,Silver,2024-03-10,tari410@email.com,0822-2279-1585,1
+411,MBR-0411,Mira Wulandari,Female,1995-04-04,25-35,Semarang,Central Java,Gold,2022-10-31,mira411@email.com,0854-4224-1469,1
+412,MBR-0412,Fajar Maulana,Female,1975-01-11,> 45,Bandung,West Java,Gold,2023-01-20,fajar412@email.com,0838-1749-7772,1
+413,MBR-0413,Putri Gunawan,Male,1973-03-20,> 45,Sidoarjo,East Java,Gold,2024-08-20,putri413@email.com,0891-6962-8385,1
+414,MBR-0414,Laras Purnomo,Female,1999-08-25,25-35,Yogyakarta,Yogyakarta,Regular,2024-06-20,laras414@email.com,0892-9573-5827,1
+415,MBR-0415,Sari Handayani,Female,2001-02-12,< 25,Tangerang,Banten,Regular,2023-11-08,sari415@email.com,0849-5066-6262,1
+416,MBR-0416,Galih Rahayu,Male,1981-03-04,36-45,Sidoarjo,East Java,Gold,2022-09-18,galih416@email.com,0837-5009-8830,1
+417,MBR-0417,Wati Permata,Male,1995-01-13,25-35,Sidoarjo,East Java,Regular,2024-02-16,wati417@email.com,0891-6277-1852,1
+418,MBR-0418,Wati Hidayat,Male,1997-01-27,25-35,North Jakarta,Jakarta,Gold,2023-11-04,wati418@email.com,0828-1133-7998,1
+419,MBR-0419,Zahra Handayani,Female,1996-04-14,25-35,Surabaya,East Java,Silver,2022-12-24,zahra419@email.com,0875-2516-2661,1
+420,MBR-0420,Agus Kurniawan,Male,2000-09-17,< 25,Solo,Central Java,Regular,2023-06-24,agus420@email.com,0864-5974-8611,1
+421,MBR-0421,Vina Susanti,Male,1971-11-03,> 45,Semarang,Central Java,Regular,2024-02-28,vina421@email.com,0843-3595-8818,1
+422,MBR-0422,Oka Pratama,Male,1993-06-11,25-35,Medan,North Sumatra,Platinum,2022-06-24,oka422@email.com,0830-7772-3981,1
+423,MBR-0423,Sari Rahmawati,Female,2001-10-25,< 25,Depok,West Java,Platinum,2024-04-04,sari423@email.com,0831-6321-9691,1
+424,MBR-0424,Candra Sari,Male,1984-09-28,36-45,Makassar,South Sulawesi,Regular,2024-05-09,candra424@email.com,0827-9589-7351,1
+425,MBR-0425,Reza Kurniawan,Female,1995-04-04,25-35,Solo,Central Java,Silver,2023-05-03,reza425@email.com,0883-5309-4274,1
+426,MBR-0426,Ogi Aditya,Male,1979-08-23,36-45,Tangerang,Banten,Gold,2023-02-25,ogi426@email.com,0862-6056-4690,1
+427,MBR-0427,Qori Heryanto,Male,1988-02-01,36-45,Makassar,South Sulawesi,Platinum,2024-12-05,qori427@email.com,0846-3069-8258,1
+428,MBR-0428,Pita Rahman,Male,1988-09-23,36-45,Bandung,West Java,Regular,2024-03-16,pita428@email.com,0878-2452-2020,1
+429,MBR-0429,Mira Santoso,Female,1985-07-24,36-45,Medan,North Sumatra,Regular,2023-07-24,mira429@email.com,0836-3151-2891,1
+430,MBR-0430,Zidan Rahayu,Female,1990-10-18,25-35,Depok,West Java,Platinum,2024-01-17,zidan430@email.com,0817-8806-6704,1
+431,MBR-0431,Januar Rahayu,Male,1973-06-11,> 45,Bogor,West Java,Platinum,2024-08-11,januar431@email.com,0834-8759-1757,1
+432,MBR-0432,Laras Rahayu,Male,1974-04-10,> 45,Yogyakarta,Yogyakarta,Platinum,2023-10-25,laras432@email.com,0815-6218-4412,1
+433,MBR-0433,Hani Hidayah,Female,1986-04-12,36-45,Sidoarjo,East Java,Silver,2022-10-09,hani433@email.com,0884-8277-3580,1
+434,MBR-0434,Maman Rahman,Female,1973-01-13,> 45,North Jakarta,Jakarta,Regular,2022-11-13,maman434@email.com,0863-5707-8037,1
+435,MBR-0435,Citra Rahayu,Female,1981-03-05,36-45,North Jakarta,Jakarta,Silver,2022-03-13,citra435@email.com,0860-5505-9272,1
+436,MBR-0436,Sari Andrianto,Male,1984-04-14,36-45,Surabaya,East Java,Regular,2023-05-10,sari436@email.com,0895-2313-7005,1
+437,MBR-0437,Wati Susanti,Male,1973-06-13,> 45,South Jakarta,Jakarta,Platinum,2023-07-17,wati437@email.com,0855-8200-4903,1
+438,MBR-0438,Lina Saputra,Male,1973-08-23,> 45,Denpasar,Bali,Platinum,2023-09-18,lina438@email.com,0845-1046-5978,1
+439,MBR-0439,Vivi Handayani,Female,1983-03-25,36-45,Bekasi,West Java,Platinum,2022-07-18,vivi439@email.com,0843-7849-8273,1
+440,MBR-0440,Galih Heryanto,Male,1993-10-17,25-35,Yogyakarta,Yogyakarta,Gold,2023-05-22,galih440@email.com,0826-5674-1292,1
+441,MBR-0441,Xena Hakim,Female,1985-07-20,36-45,South Jakarta,Jakarta,Regular,2023-12-05,xena441@email.com,0843-9993-6757,1
+442,MBR-0442,Oka Kurniawan,Male,1995-04-20,25-35,Tangerang,Banten,Regular,2024-10-20,oka442@email.com,0862-6736-6622,1
+443,MBR-0443,Ogi Maulana,Male,1991-08-12,25-35,Semarang,Central Java,Platinum,2023-11-11,ogi443@email.com,0898-3629-9432,1
+444,MBR-0444,Maman Kusuma,Female,1982-12-28,36-45,Malang,East Java,Regular,2024-04-14,maman444@email.com,0812-1434-5526,1
+445,MBR-0445,Zahra Jaya,Male,1987-06-24,36-45,Malang,East Java,Regular,2022-09-27,zahra445@email.com,0811-8141-4960,1
+446,MBR-0446,Joko Prasetyo,Female,2002-08-08,< 25,Depok,West Java,Silver,2022-02-12,joko446@email.com,0884-5209-3223,1
+447,MBR-0447,Vivi Putri,Female,1999-02-18,25-35,Central Jakarta,Jakarta,Regular,2022-01-25,vivi447@email.com,0880-7420-2529,1
+448,MBR-0448,Sandi Nurjanah,Male,1980-05-16,36-45,Denpasar,Bali,Regular,2022-03-11,sandi448@email.com,0817-1190-6244,1
+449,MBR-0449,Fitri Santoso,Female,1991-07-24,25-35,Denpasar,Bali,Regular,2024-10-17,fitri449@email.com,0854-9629-2383,1
+450,MBR-0450,Sandi Dewi,Female,1984-08-05,36-45,Yogyakarta,Yogyakarta,Regular,2022-10-20,sandi450@email.com,0859-1209-5723,1
+451,MBR-0451,Indah Wijaya,Female,1976-01-20,> 45,South Jakarta,Jakarta,Regular,2022-11-10,indah451@email.com,0827-1336-1494,1
+452,MBR-0452,Joko Firmansyah,Male,1982-09-14,36-45,Medan,North Sumatra,Silver,2024-01-01,joko452@email.com,0845-2778-8844,1
+453,MBR-0453,Wawan Hakim,Female,1999-09-09,25-35,Palembang,South Sumatra,Regular,2022-03-28,wawan453@email.com,0859-9230-2638,1
+454,MBR-0454,Umar Wahyuni,Female,1984-11-11,36-45,North Jakarta,Jakarta,Regular,2022-08-08,umar454@email.com,0826-7214-2522,1
+455,MBR-0455,Lina Lestari,Female,1976-09-20,> 45,Sidoarjo,East Java,Gold,2022-07-17,lina455@email.com,0848-3510-3532,1
+456,MBR-0456,Dian Astuti,Female,1994-08-12,25-35,Makassar,South Sulawesi,Platinum,2022-07-03,dian456@email.com,0848-2256-7880,1
+457,MBR-0457,Vivi Jaya,Male,2000-05-01,< 25,North Jakarta,Jakarta,Regular,2023-06-12,vivi457@email.com,0868-6533-5104,1
+458,MBR-0458,Fajar Nugroho,Female,2001-04-20,< 25,South Jakarta,Jakarta,Silver,2023-12-09,fajar458@email.com,0818-1443-5434,1
+459,MBR-0459,Hendra Rahman,Male,1974-04-23,> 45,Semarang,Central Java,Platinum,2024-11-25,hendra459@email.com,0834-7899-8453,1
+460,MBR-0460,Maman Saputra,Female,1996-04-27,25-35,Bogor,West Java,Regular,2024-08-27,maman460@email.com,0834-5465-5431,1
+461,MBR-0461,Rini Lestari,Female,1974-07-08,> 45,Depok,West Java,Platinum,2024-06-11,rini461@email.com,0815-9320-7531,1
+462,MBR-0462,Ivan Heryanto,Female,1979-10-16,36-45,North Jakarta,Jakarta,Gold,2024-06-23,ivan462@email.com,0897-5538-2458,1
+463,MBR-0463,Xena Rahman,Male,1987-07-18,36-45,Solo,Central Java,Regular,2022-05-10,xena463@email.com,0845-2561-4392,1
+464,MBR-0464,Ucup Firmansyah,Female,1986-10-16,36-45,Tangerang,Banten,Regular,2023-07-25,ucup464@email.com,0857-6453-2190,1
+465,MBR-0465,Agus Nugroho,Male,1997-11-17,25-35,Denpasar,Bali,Regular,2024-06-15,agus465@email.com,0822-6201-4161,1
+466,MBR-0466,Budi Heryanto,Female,1981-04-20,36-45,Depok,West Java,Regular,2023-04-24,budi466@email.com,0840-8736-4175,1
+467,MBR-0467,Galih Nugroho,Male,1977-09-15,> 45,Malang,East Java,Platinum,2022-06-22,galih467@email.com,0824-9051-5658,1
+468,MBR-0468,Yudi Susanti,Male,1983-12-21,36-45,Bogor,West Java,Gold,2023-05-24,yudi468@email.com,0861-5747-3452,1
+469,MBR-0469,Laras Rahayu,Male,1977-12-17,> 45,Semarang,Central Java,Platinum,2023-08-30,laras469@email.com,0875-4073-2269,1
+470,MBR-0470,Dian Rahman,Female,1991-06-04,25-35,Bekasi,West Java,Regular,2022-08-07,dian470@email.com,0816-5144-8365,1
+471,MBR-0471,Joko Santoso,Male,1992-06-16,25-35,Denpasar,Bali,Platinum,2023-01-16,joko471@email.com,0850-1868-6565,1
+472,MBR-0472,Putri Kurniawan,Male,2001-04-03,< 25,Surabaya,East Java,Regular,2022-06-11,putri472@email.com,0887-3386-6547,1
+473,MBR-0473,Tono Saputra,Female,1984-05-11,36-45,Tangerang,Banten,Gold,2022-08-22,tono473@email.com,0837-1908-1947,1
+474,MBR-0474,Laras Pratama,Female,1984-09-14,36-45,Medan,North Sumatra,Gold,2024-03-19,laras474@email.com,0854-9002-8213,1
+475,MBR-0475,Bayu Wijaya,Female,1995-10-18,25-35,Bogor,West Java,Regular,2024-05-12,bayu475@email.com,0851-5425-9298,1
+476,MBR-0476,Indah Putri,Female,1983-11-10,36-45,Surabaya,East Java,Platinum,2022-07-06,indah476@email.com,0810-8073-7486,1
+477,MBR-0477,Pita Santoso,Male,1978-02-18,> 45,Bandung,West Java,Silver,2024-08-23,pita477@email.com,0873-5731-6274,1
+478,MBR-0478,Sari Sari,Female,1992-03-26,25-35,North Jakarta,Jakarta,Gold,2022-10-13,sari478@email.com,0816-8366-6232,1
+479,MBR-0479,Mira Kusuma,Female,1999-04-22,25-35,Palembang,South Sumatra,Regular,2023-03-29,mira479@email.com,0865-8832-7147,1
+480,MBR-0480,Zahra Andrianto,Male,2000-12-01,< 25,South Jakarta,Jakarta,Platinum,2022-06-17,zahra480@email.com,0859-9612-5537,1
+481,MBR-0481,Reza Iskandar,Male,1987-03-12,36-45,Palembang,South Sumatra,Platinum,2022-02-03,reza481@email.com,0885-7145-1280,1
+482,MBR-0482,Galih Handayani,Female,1978-10-01,> 45,Semarang,Central Java,Silver,2022-05-11,galih482@email.com,0895-9681-5676,1
+483,MBR-0483,Umar Nurjanah,Female,1994-07-20,25-35,Palembang,South Sumatra,Regular,2024-09-12,umar483@email.com,0865-3461-2644,1
+484,MBR-0484,Kartini Setiawan,Male,1998-10-09,25-35,Makassar,South Sulawesi,Regular,2024-06-12,kartini484@email.com,0811-5794-7731,1
+485,MBR-0485,Yanti Hidayah,Female,1977-08-16,> 45,Yogyakarta,Yogyakarta,Silver,2024-01-15,yanti485@email.com,0837-3378-8468,1
+486,MBR-0486,Sandi Nurjanah,Female,1993-03-11,25-35,Bekasi,West Java,Regular,2023-08-29,sandi486@email.com,0816-6183-5512,1
+487,MBR-0487,Umar Purnomo,Female,1991-11-28,25-35,Malang,East Java,Regular,2024-04-13,umar487@email.com,0825-8554-6319,1
+488,MBR-0488,Maman Hidayah,Female,1970-04-06,> 45,Denpasar,Bali,Regular,2024-09-10,maman488@email.com,0812-1168-7732,1
+489,MBR-0489,Sandi Aditya,Female,1996-10-09,25-35,North Jakarta,Jakarta,Silver,2024-01-28,sandi489@email.com,0830-1559-6612,1
+490,MBR-0490,Hendra Iskandar,Female,1999-07-06,25-35,Solo,Central Java,Regular,2022-11-12,hendra490@email.com,0894-2827-7372,1
+491,MBR-0491,Nani Heryanto,Female,1976-09-03,> 45,Medan,North Sumatra,Regular,2024-08-26,nani491@email.com,0810-8417-3238,1
+492,MBR-0492,Hendra Hidayat,Female,1985-08-26,36-45,Sidoarjo,East Java,Platinum,2022-09-25,hendra492@email.com,0822-5847-1958,1
+493,MBR-0493,Yanti Rahayu,Female,1991-06-12,25-35,Bogor,West Java,Regular,2023-08-13,yanti493@email.com,0876-4919-6326,1
+494,MBR-0494,Agus Wahyuni,Male,1988-03-24,36-45,Tangerang,Banten,Platinum,2022-08-31,agus494@email.com,0885-8799-5225,1
+495,MBR-0495,Eko Andrianto,Female,2000-08-12,< 25,Semarang,Central Java,Gold,2023-01-23,eko495@email.com,0869-9069-1171,1
+496,MBR-0496,Candra Rahayu,Female,1987-02-18,36-45,North Jakarta,Jakarta,Gold,2023-09-23,candra496@email.com,0882-3528-6113,1
+497,MBR-0497,Galih Kusuma,Male,1995-08-16,25-35,Surabaya,East Java,Gold,2023-11-05,galih497@email.com,0873-1586-4068,1
+498,MBR-0498,Rini Jaya,Female,1972-05-27,> 45,Tangerang,Banten,Regular,2022-07-30,rini498@email.com,0867-8344-4953,1
+499,MBR-0499,Xena Rahmawati,Female,1983-08-25,36-45,North Jakarta,Jakarta,Silver,2022-12-13,xena499@email.com,0861-5417-9564,1
+500,MBR-0500,Tari Rahayu,Female,1980-12-18,36-45,Palembang,South Sumatra,Regular,2022-12-16,tari500@email.com,0821-1961-2843,1
+501,MBR-0501,Agus Pratama,Male,1984-02-20,36-45,Solo,Central Java,Platinum,2023-05-21,agus501@email.com,0883-7952-2663,1
+502,MBR-0502,Kiki Heryanto,Female,1983-05-14,36-45,Bekasi,West Java,Silver,2023-09-16,kiki502@email.com,0829-4125-5776,1
+503,MBR-0503,Dian Firmansyah,Female,2002-02-12,< 25,North Jakarta,Jakarta,Regular,2024-06-29,dian503@email.com,0899-3228-5855,1
+504,MBR-0504,Sari Putri,Female,2001-09-23,< 25,Malang,East Java,Regular,2023-04-22,sari504@email.com,0899-1104-8948,1
+505,MBR-0505,Nova Putri,Female,2001-09-23,< 25,Malang,East Java,Regular,2022-12-21,nova505@email.com,0857-5818-1691,1
+506,MBR-0506,Bayu Permata,Female,2000-02-14,< 25,North Jakarta,Jakarta,Regular,2024-05-23,bayu506@email.com,0883-1654-4461,1
+507,MBR-0507,Citra Firmansyah,Male,1999-05-03,25-35,Palembang,South Sumatra,Silver,2024-07-04,citra507@email.com,0823-5967-6347,1
+508,MBR-0508,Agus Lestari,Female,1973-04-03,> 45,South Jakarta,Jakarta,Platinum,2024-01-28,agus508@email.com,0820-8494-9229,1
+509,MBR-0509,Galih Rahmawati,Female,2002-09-10,< 25,Solo,Central Java,Regular,2022-05-26,galih509@email.com,0888-6338-7133,1
+510,MBR-0510,Lina Putri,Female,1978-09-03,> 45,Palembang,South Sumatra,Silver,2023-11-11,lina510@email.com,0885-5255-3320,1
+511,MBR-0511,Devi Prasetyo,Female,1993-03-04,25-35,Denpasar,Bali,Silver,2023-05-02,devi511@email.com,0878-5024-1884,1
+512,MBR-0512,Oka Prasetyo,Male,1989-12-01,25-35,Yogyakarta,Yogyakarta,Regular,2024-09-18,oka512@email.com,0849-9024-2316,1
+513,MBR-0513,Yudi Dewi,Male,1987-09-19,36-45,Bandung,West Java,Regular,2024-09-09,yudi513@email.com,0865-3978-4167,1
+514,MBR-0514,Wawan Santoso,Male,1970-04-06,> 45,Malang,East Java,Regular,2022-08-25,wawan514@email.com,0831-9854-4380,1
+515,MBR-0515,Tono Nurjanah,Male,1980-07-28,36-45,Medan,North Sumatra,Silver,2023-03-04,tono515@email.com,0853-6721-7504,1
+516,MBR-0516,Fajar Wulandari,Female,1993-09-14,25-35,Tangerang,Banten,Silver,2022-07-22,fajar516@email.com,0863-8136-6712,1
+517,MBR-0517,Erna Firmansyah,Male,1999-07-11,25-35,Semarang,Central Java,Gold,2023-02-24,erna517@email.com,0883-8100-9897,1
+518,MBR-0518,Zahra Dewi,Male,1976-07-24,> 45,Bogor,West Java,Platinum,2023-07-20,zahra518@email.com,0828-4250-8105,1
+519,MBR-0519,Zidan Prasetyo,Male,1974-06-15,> 45,Solo,Central Java,Regular,2023-10-21,zidan519@email.com,0835-3306-7101,1
+520,MBR-0520,Reza Gunawan,Male,1974-08-19,> 45,Sidoarjo,East Java,Regular,2024-11-13,reza520@email.com,0811-2947-1521,1
+521,MBR-0521,Oka Pratama,Male,1990-09-17,25-35,Solo,Central Java,Platinum,2024-06-24,oka521@email.com,0854-6600-8177,1
