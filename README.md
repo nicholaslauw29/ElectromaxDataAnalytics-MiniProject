@@ -28,7 +28,6 @@
 3. **Regional Luxury Demand, 80% Cashless Adoption & Flat Loyalty Tiers:** SQL Multi-JOIN analysis of December 2025's Top 5 completed orders reveals **multi-unit (2–3x) premium purchases** (`LG 55" OLED 4K TV` & `Panasonic Side by Side 500L`) across **Jakarta, Semarang, and Bandung**, while member brand analysis shows **Daikin (`IDR 11,70M`)** and **LG (`IDR 9,94M`)** lead average ticket size. On the customer side, **~80% of transactions are cashless**, **97% of promotional revenue** comes from just two mechanics (`Flash Sale Weekend` `16%` & `Bundling AC + Instalasi` `15%`), and all 4 loyalty tiers (`Regular`, `Silver`, `Gold`, `Platinum`) exhibit **identical `~36 tx/yr` purchase frequency**.
 
 ![Power BI Executive Overview 2025](images/01_executive_overview_dashboard%202025.png)
-
 ---
 
 ## 1. Business Context & Questions Answered
